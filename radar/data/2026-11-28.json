@@ -38,6 +38,8 @@
     "RichardCordeiro"
    ],
    "sprint": 4,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -58,6 +60,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -78,6 +82,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -98,6 +104,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -118,6 +126,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -138,6 +148,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -158,6 +170,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -178,6 +192,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -198,6 +214,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -218,6 +236,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -238,6 +258,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -258,6 +280,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -278,6 +302,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -298,6 +324,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -318,6 +346,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -338,6 +368,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -358,6 +390,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -378,6 +412,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -398,6 +434,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -418,6 +456,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -439,6 +479,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -459,6 +501,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -479,6 +523,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -499,6 +545,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -519,6 +567,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -539,6 +589,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -559,6 +611,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -579,6 +633,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -599,6 +655,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -619,6 +677,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -639,6 +699,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -659,6 +721,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -679,6 +743,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -699,6 +765,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -719,6 +787,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -739,6 +809,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -759,6 +831,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -779,6 +853,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -799,6 +875,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -819,6 +897,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -839,6 +919,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -859,6 +941,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -879,6 +963,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -899,6 +985,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -919,6 +1007,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -939,6 +1029,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -959,6 +1051,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -979,6 +1073,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -999,6 +1095,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -1019,6 +1117,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -1039,6 +1139,8 @@
     "thiagosabreu"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -1059,6 +1161,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -1079,6 +1183,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -1099,6 +1205,8 @@
     "RichardCordeiro"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 5
@@ -1119,6 +1227,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -1139,6 +1249,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -1159,6 +1271,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 4
@@ -1179,6 +1293,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 34
@@ -1199,6 +1315,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 34
@@ -1219,6 +1337,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1239,6 +1359,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1259,6 +1381,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1279,6 +1403,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1299,6 +1425,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1319,6 +1447,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1339,6 +1469,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1359,6 +1491,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1379,6 +1513,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1399,6 +1535,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1419,6 +1557,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1439,6 +1579,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1459,6 +1601,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -1479,6 +1623,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 8.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1499,6 +1645,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 8.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1519,6 +1667,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 16.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -1539,6 +1689,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1559,6 +1711,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1579,6 +1733,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1599,6 +1755,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1619,6 +1777,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1639,6 +1799,8 @@
     "JoaoBaranov"
    ],
    "sprint": 1,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -1659,6 +1821,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1679,6 +1843,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1699,6 +1865,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1719,6 +1887,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1739,6 +1909,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1759,6 +1931,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1779,6 +1953,8 @@
     "victorgsnogueira"
    ],
    "sprint": 1,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -1799,6 +1975,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -1819,6 +1997,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1839,6 +2019,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1859,6 +2041,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1879,6 +2063,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1899,6 +2085,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1919,6 +2107,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1939,6 +2129,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -1959,6 +2151,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -1979,6 +2173,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -1999,6 +2195,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 15
@@ -2019,6 +2217,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 15
@@ -2040,6 +2240,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 15
@@ -2060,6 +2262,8 @@
     "vp-p"
    ],
    "sprint": 4,
+   "hours": 5.0,
+   "state_reason": null,
    "days_in_status": 1,
    "times": {
     "Dias até o 1º commit": 53
@@ -2080,6 +2284,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2100,6 +2306,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -2120,6 +2328,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -2140,6 +2350,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -2160,6 +2372,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2180,6 +2394,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -2200,6 +2416,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -2220,6 +2438,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2240,6 +2460,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2260,6 +2482,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2280,6 +2504,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2300,6 +2526,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2320,6 +2548,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2340,6 +2570,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -2360,6 +2592,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2380,6 +2614,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2400,6 +2636,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2420,6 +2658,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2440,6 +2680,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2460,6 +2702,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2480,6 +2724,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2500,6 +2746,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2520,6 +2768,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2540,6 +2790,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2560,6 +2812,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -2580,6 +2834,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2600,6 +2856,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2620,6 +2878,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2640,6 +2900,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2660,6 +2922,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2680,6 +2944,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2700,6 +2966,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2720,6 +2988,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2740,6 +3010,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -2760,6 +3032,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 8
@@ -2780,6 +3054,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -2800,6 +3076,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2820,6 +3098,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2840,6 +3120,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2860,6 +3142,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2880,6 +3164,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -2900,6 +3186,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2920,6 +3208,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2940,6 +3230,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2960,6 +3252,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -2980,6 +3274,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -3000,6 +3296,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 8
@@ -3020,6 +3318,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 8
@@ -3040,6 +3340,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3060,6 +3362,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3080,6 +3384,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3100,6 +3406,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3120,6 +3428,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3140,6 +3450,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3160,6 +3472,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3180,6 +3494,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -3200,6 +3516,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3220,6 +3538,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3240,6 +3560,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3260,6 +3582,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3280,6 +3604,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3300,6 +3626,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3320,6 +3648,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3340,6 +3670,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -3360,6 +3692,8 @@
     "joaoandrade17"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -3380,6 +3714,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3400,6 +3736,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3420,6 +3758,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3440,6 +3780,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3460,6 +3802,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3480,6 +3824,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -3500,6 +3846,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3520,6 +3868,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -3540,6 +3890,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3560,6 +3912,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3580,6 +3934,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3600,6 +3956,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3620,6 +3978,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3640,6 +4000,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 3
@@ -3660,6 +4022,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3680,6 +4044,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -3700,6 +4066,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3720,6 +4088,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -3740,6 +4110,8 @@
     "JoaoBaranov"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3760,6 +4132,8 @@
     "RichardCordeiro"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3780,6 +4154,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3800,6 +4176,8 @@
     "vp-p"
    ],
    "sprint": 2,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3820,6 +4198,8 @@
     "vp-p"
    ],
    "sprint": 2,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3840,6 +4220,8 @@
     "vp-p"
    ],
    "sprint": 2,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3860,6 +4242,8 @@
     "vp-p"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -3880,6 +4264,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3900,6 +4286,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3920,6 +4308,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3940,6 +4330,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3960,6 +4352,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -3980,6 +4374,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4000,6 +4396,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4020,6 +4418,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4040,6 +4440,8 @@
     "victorgsnogueira"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4060,6 +4462,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4080,6 +4484,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4100,6 +4506,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4120,6 +4528,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4140,6 +4550,8 @@
     "thiagosabreu"
    ],
    "sprint": 2,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -4160,6 +4572,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4180,6 +4594,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4200,6 +4616,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4220,6 +4638,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4240,6 +4660,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4260,6 +4682,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -4280,6 +4704,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4300,6 +4726,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4320,6 +4748,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4340,6 +4770,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -4360,6 +4792,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4380,6 +4814,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4400,6 +4836,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4420,6 +4858,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4440,6 +4880,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4460,6 +4902,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4480,6 +4924,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4500,6 +4946,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4520,6 +4968,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4540,6 +4990,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 7
@@ -4560,6 +5012,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 7
@@ -4580,6 +5034,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 7
@@ -4600,6 +5056,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -4620,6 +5078,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -4640,6 +5100,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -4660,6 +5122,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 8
@@ -4680,6 +5144,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 9
@@ -4700,6 +5166,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 9
@@ -4720,6 +5188,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
@@ -4738,6 +5208,8 @@
    "status_since": "2026-11-22T18:40:23Z",
    "assignees": [],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4756,6 +5228,8 @@
    "status_since": "2026-11-22T18:40:25Z",
    "assignees": [],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4774,6 +5248,8 @@
    "status_since": "2026-11-22T18:40:27Z",
    "assignees": [],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4794,6 +5270,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4814,6 +5292,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4834,6 +5314,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 10
@@ -4854,6 +5336,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4874,6 +5358,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4894,6 +5380,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4914,6 +5402,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -4934,6 +5424,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 6.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -4954,6 +5446,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -4974,6 +5468,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -4994,6 +5490,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -5014,6 +5512,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -5034,6 +5534,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 12
@@ -5054,6 +5556,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 12
@@ -5074,6 +5578,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5092,6 +5598,8 @@
    "status_since": "2026-11-22T19:27:01Z",
    "assignees": [],
    "sprint": 3,
+   "hours": 6.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5112,6 +5620,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -5132,6 +5642,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 17
@@ -5152,6 +5664,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 11
@@ -5172,6 +5686,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 12
@@ -5192,6 +5708,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 12
@@ -5212,6 +5730,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 16
@@ -5232,6 +5752,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5252,6 +5774,8 @@
     "victorgsnogueira"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -5272,6 +5796,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 13
@@ -5292,6 +5818,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 5.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -5312,6 +5840,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -5332,6 +5862,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -5352,6 +5884,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "NOT_PLANNED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5373,6 +5907,8 @@
     "JoaoBaranov"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 20,
    "times": {
     "Dias até o 1º commit": 20
@@ -5393,6 +5929,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -5413,6 +5951,8 @@
     "JoaoBaranov"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -5433,6 +5973,8 @@
     "IsaacOliveiraSouza"
    ],
    "sprint": 4,
+   "hours": 4.0,
+   "state_reason": null,
    "days_in_status": 15,
    "times": {
     "Dias até o 1º commit": 15
@@ -5453,6 +5995,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5473,6 +6017,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 4.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5493,6 +6039,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5513,6 +6061,8 @@
     "RichardCordeiro"
    ],
    "sprint": 3,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5533,6 +6083,8 @@
     "JoaoBaranov"
    ],
    "sprint": null,
+   "hours": 0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 0
@@ -5553,6 +6105,8 @@
     "joaoandrade17"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": null
@@ -5573,6 +6127,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -5593,6 +6149,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -5613,6 +6171,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 1
@@ -5633,6 +6193,8 @@
     "thiagosabreu"
    ],
    "sprint": 3,
+   "hours": 1.0,
+   "state_reason": "COMPLETED",
    "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 2
@@ -5644,19 +6206,21 @@
    "task": "DVP-79",
    "story": null,
    "title": "DVP-79 Document the CI process in the API-5 repository",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-22T23:13:02Z",
-   "closed_at": null,
-   "status": "Todo",
-   "status_since": "2026-11-22T23:13:08Z",
+   "closed_at": "2026-11-29T00:35:25Z",
+   "status": "Done",
+   "status_since": "2026-11-29T00:35:23Z",
    "assignees": [
     "victorgsnogueira",
     "joaoandrade17"
    ],
    "sprint": 4,
-   "days_in_status": 6,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
-    "Dias até o 1º commit": 6
+    "Dias até o 1º commit": null
    }
   },
   {
@@ -5675,6 +6239,8 @@
     "joaoandrade17"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 6,
    "times": {
     "Dias até o 1º commit": 6
@@ -5686,19 +6252,21 @@
    "task": "DVP-81",
    "story": null,
    "title": "DVP-81 Document the QA process in the API-5 repository",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-22T23:13:26Z",
-   "closed_at": null,
-   "status": "Todo",
-   "status_since": "2026-11-22T23:13:32Z",
+   "closed_at": "2026-11-29T00:35:26Z",
+   "status": "Done",
+   "status_since": "2026-11-29T00:35:25Z",
    "assignees": [
     "RichardCordeiro",
     "joaoandrade17"
    ],
    "sprint": 4,
-   "days_in_status": 6,
+   "hours": 2.0,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
-    "Dias até o 1º commit": 6
+    "Dias até o 1º commit": null
    }
   },
   {
@@ -5717,6 +6285,8 @@
     "joaoandrade17"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 6,
    "times": {
     "Dias até o 1º commit": 6
@@ -5738,6 +6308,8 @@
     "vp-p"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 6,
    "times": {
     "Dias até o 1º commit": 6
@@ -5749,18 +6321,20 @@
    "task": "DVP-84",
    "story": null,
    "title": "DVP-84 Define the documentation standard and the folder structure of the API-5 repository",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-22T23:20:48Z",
-   "closed_at": null,
-   "status": "Todo",
-   "status_since": "2026-11-22T23:20:56Z",
+   "closed_at": "2026-11-29T00:35:28Z",
+   "status": "Done",
+   "status_since": "2026-11-29T00:35:26Z",
    "assignees": [
     "joaoandrade17"
    ],
    "sprint": 4,
-   "days_in_status": 6,
+   "hours": 3.0,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
-    "Dias até o 1º commit": 6
+    "Dias até o 1º commit": null
    }
   },
   {
@@ -5776,6 +6350,8 @@
    "status_since": "2026-11-27T01:26:28Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 4.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5794,6 +6370,8 @@
    "status_since": "2026-11-27T01:26:36Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5812,6 +6390,8 @@
    "status_since": "2026-11-27T01:26:43Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 3.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5830,6 +6410,8 @@
    "status_since": "2026-11-27T01:26:50Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 4.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5848,6 +6430,8 @@
    "status_since": "2026-11-27T01:26:59Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5866,6 +6450,8 @@
    "status_since": "2026-11-27T01:27:06Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5884,6 +6470,8 @@
    "status_since": "2026-11-27T01:27:13Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 1.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5902,6 +6490,8 @@
    "status_since": "2026-11-27T01:27:24Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5920,6 +6510,8 @@
    "status_since": "2026-11-27T01:27:31Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 4.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5938,6 +6530,8 @@
    "status_since": "2026-11-27T01:27:38Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5956,6 +6550,8 @@
    "status_since": "2026-11-27T01:27:44Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 3.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5974,6 +6570,8 @@
    "status_since": "2026-11-27T01:27:51Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -5992,6 +6590,8 @@
    "status_since": "2026-11-27T01:27:58Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -6010,6 +6610,8 @@
    "status_since": "2026-11-27T01:28:04Z",
    "assignees": [],
    "sprint": 4,
+   "hours": 1.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
@@ -6030,9 +6632,55 @@
     "victorgsnogueira"
    ],
    "sprint": 4,
+   "hours": 2.0,
+   "state_reason": null,
    "days_in_status": 2,
    "times": {
     "Dias até o 1º commit": 2
+   }
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhMupN0",
+   "number": 447,
+   "task": "DVP-87",
+   "story": null,
+   "title": "DVP-87 Show the sprint burndown in the board Insights",
+   "state": "OPEN",
+   "created_at": "2026-11-29T01:19:45Z",
+   "closed_at": null,
+   "status": "In Progress",
+   "status_since": "2026-11-29T01:50:10Z",
+   "assignees": [
+    "RichardCordeiro"
+   ],
+   "sprint": 4,
+   "hours": 4.0,
+   "state_reason": null,
+   "days_in_status": 0,
+   "times": {
+    "Dias até o 1º commit": 0
+   }
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhMuz4Y",
+   "number": 449,
+   "task": "DVP-88",
+   "story": null,
+   "title": "DVP-88 Version the deploy scripts in the API5-Backend repository",
+   "state": "OPEN",
+   "created_at": "2026-11-29T01:44:24Z",
+   "closed_at": null,
+   "status": "Review",
+   "status_since": "2026-11-29T01:51:45Z",
+   "assignees": [
+    "IsaacOliveiraSouza"
+   ],
+   "sprint": 4,
+   "hours": 1.0,
+   "state_reason": null,
+   "days_in_status": 0,
+   "times": {
+    "Dias até o 1º commit": 0
    }
   }
  ],
@@ -8332,27 +8980,11 @@
    "author": "victorgsnogueira"
   },
   {
-   "date": "2026-11-22T23:13:08Z",
-   "author": "joaoandrade17"
-  },
-  {
-   "date": "2026-11-22T23:13:08Z",
-   "author": "victorgsnogueira"
-  },
-  {
    "date": "2026-11-22T23:13:20Z",
    "author": "IsaacOliveiraSouza"
   },
   {
    "date": "2026-11-22T23:13:20Z",
-   "author": "joaoandrade17"
-  },
-  {
-   "date": "2026-11-22T23:13:32Z",
-   "author": "RichardCordeiro"
-  },
-  {
-   "date": "2026-11-22T23:13:32Z",
    "author": "joaoandrade17"
   },
   {
@@ -8370,10 +9002,6 @@
   {
    "date": "2026-11-22T23:13:55Z",
    "author": "vp-p"
-  },
-  {
-   "date": "2026-11-22T23:20:56Z",
-   "author": "joaoandrade17"
   },
   {
    "date": "2026-11-23T00:22:01Z",
@@ -8434,12 +9062,45 @@
   {
    "date": "2026-11-27T19:53:04Z",
    "author": "vp-p"
+  },
+  {
+   "date": "2026-11-29T00:35:23Z",
+   "author": "joaoandrade17"
+  },
+  {
+   "date": "2026-11-29T00:35:23Z",
+   "author": "victorgsnogueira"
+  },
+  {
+   "date": "2026-11-29T00:35:25Z",
+   "author": "RichardCordeiro"
+  },
+  {
+   "date": "2026-11-29T00:35:25Z",
+   "author": "joaoandrade17"
+  },
+  {
+   "date": "2026-11-29T00:35:26Z",
+   "author": "joaoandrade17"
+  },
+  {
+   "date": "2026-11-29T01:50:10Z",
+   "author": "RichardCordeiro"
+  },
+  {
+   "date": "2026-11-29T01:51:45Z",
+   "author": "IsaacOliveiraSouza"
+  },
+  {
+   "date": "2026-11-29T01:51:47Z",
+   "author": "victorgsnogueira"
   }
  ],
  "metrics": [
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUZ6g",
    "semana": "S1·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8447,6 +9108,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUZ9g",
    "semana": "S1·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8454,6 +9116,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaBI",
    "semana": "S1·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8461,6 +9124,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaE4",
    "semana": "S1·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 1.0,
    "pessoa": null
@@ -8468,6 +9132,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaLE",
    "semana": "S1·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8475,6 +9140,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaPo",
    "semana": "S1·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 26.0,
    "pessoa": null
@@ -8482,6 +9148,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaTQ",
    "semana": "S1·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 82.0,
    "pessoa": null
@@ -8489,6 +9156,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaWM",
    "semana": "S1·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 398.0,
    "pessoa": null
@@ -8496,6 +9164,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaZ8",
    "semana": "S2·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8503,6 +9172,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUadI",
    "semana": "S2·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8510,6 +9180,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUahY",
    "semana": "S2·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 49.0,
    "pessoa": null
@@ -8517,6 +9188,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUalQ",
    "semana": "S2·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8524,6 +9196,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUaow",
    "semana": "S2·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 22.0,
    "pessoa": null
@@ -8531,6 +9204,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUasE",
    "semana": "S2·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8538,6 +9212,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUawc",
    "semana": "S2·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 52.0,
    "pessoa": null
@@ -8545,6 +9220,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUazI",
    "semana": "S2·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 455.0,
    "pessoa": null
@@ -8552,6 +9228,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUa2s",
    "semana": "S3·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8559,6 +9236,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUa6k",
    "semana": "S3·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8566,6 +9244,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUa9k",
    "semana": "S3·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 62.0,
    "pessoa": null
@@ -8573,6 +9252,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUbBI",
    "semana": "S3·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 44.0,
    "pessoa": null
@@ -8580,6 +9260,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUbEs",
    "semana": "S3·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 7.0,
    "pessoa": null
@@ -8587,6 +9268,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUbIA",
    "semana": "S3·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 48.0,
    "pessoa": null
@@ -8594,6 +9276,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUbLI",
    "semana": "S3·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 12.0,
    "pessoa": null
@@ -8601,6 +9284,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJUbQI",
    "semana": "S3·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 144.0,
    "pessoa": null
@@ -8608,6 +9292,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfbU",
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 34.0,
    "pessoa": "IsaacOliveiraSouza"
@@ -8615,6 +9300,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVffU",
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 11.0,
    "pessoa": "JoaoBaranov"
@@ -8622,6 +9308,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfiQ",
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 65.0,
    "pessoa": "RichardCordeiro"
@@ -8629,6 +9316,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVflg",
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 28.0,
    "pessoa": "thiagosabreu"
@@ -8636,6 +9324,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfpI",
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 286.0,
    "pessoa": "victorgsnogueira"
@@ -8643,6 +9332,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfs0",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 18.0,
    "pessoa": "IsaacOliveiraSouza"
@@ -8650,6 +9340,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfwo",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 52.0,
    "pessoa": "JoaoBaranov"
@@ -8657,6 +9348,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVfzg",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 68.0,
    "pessoa": "RichardCordeiro"
@@ -8664,6 +9356,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVf2k",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 156.0,
    "pessoa": "thiagosabreu"
@@ -8671,6 +9364,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVf54",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 147.0,
    "pessoa": "victorgsnogueira"
@@ -8678,6 +9372,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVf9g",
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 14.0,
    "pessoa": "vp-p"
@@ -8685,6 +9380,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVgBg",
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 37.0,
    "pessoa": "IsaacOliveiraSouza"
@@ -8692,6 +9388,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVgFQ",
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 21.0,
    "pessoa": "JoaoBaranov"
@@ -8699,6 +9396,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVgI4",
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 14.0,
    "pessoa": "RichardCordeiro"
@@ -8706,6 +9404,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVgNE",
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 124.0,
    "pessoa": "thiagosabreu"
@@ -8713,6 +9412,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhJVgPs",
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 40.0,
    "pessoa": "victorgsnogueira"
@@ -8720,6 +9420,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhMNyac",
    "semana": "S4·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0.0,
    "pessoa": null
@@ -8727,6 +9428,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhMNyd0",
    "semana": "S4·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -8734,6 +9436,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhMNyhM",
    "semana": "S4·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 16.0,
    "pessoa": null
@@ -8741,6 +9444,7 @@
   {
    "item_id": "PVTI_lADODACFtM4BjOFPzhMNyl0",
    "semana": "S4·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0.0,
    "pessoa": null
@@ -11034,6 +11738,17 @@
    "merged_at": "2026-11-23T02:41:59Z",
    "first_commit_at": "2026-11-23T02:24:25Z",
    "first_review_at": "2026-11-23T02:34:25Z"
+  },
+  {
+   "repo": "API5-Backend",
+   "number": 209,
+   "branch": "DVP-88-Version-the-deploy-scripts-in-the-API5-Backend-repository",
+   "base": "us0",
+   "task": "DVP-88",
+   "created_at": "2026-11-29T01:51:22Z",
+   "merged_at": null,
+   "first_commit_at": "2026-11-29T01:49:03Z",
+   "first_review_at": null
   },
   {
    "repo": "API5-Frontend",
@@ -17581,6 +18296,14 @@
    "author_id": "U_kgDOBf_4lg"
   },
   {
+   "repo": "API5-Backend",
+   "sha": "e0e84ceaea31b21cd150e2fac3dbb618e106f98b",
+   "date": "2026-11-29T01:49:03Z",
+   "task": "DVP-88",
+   "author": "IsaacOliveiraSouza",
+   "author_id": "U_kgDOBYES2Q"
+  },
+  {
    "repo": "API5-Frontend",
    "sha": "9daf39c56d5156d1dbc7d3cfc677eaadec751e87",
    "date": "2026-09-09T03:23:44Z",
@@ -22400,223 +23123,873 @@
  "computed": [
   {
    "semana": "S1·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S1·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S1·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S1·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 1
   },
   {
    "semana": "S1·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S1·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 26
   },
   {
    "semana": "S1·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 82
   },
   {
    "semana": "S1·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 398
   },
   {
    "semana": "S2·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S2·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S2·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 49
   },
   {
    "semana": "S2·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S2·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 22
   },
   {
    "semana": "S2·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S2·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 52
   },
   {
    "semana": "S2·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 455
   },
   {
    "semana": "S3·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S3·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S3·1",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 62
   },
   {
    "semana": "S3·1",
+   "dia": null,
    "etapa": "Commits",
    "valor": 44
   },
   {
    "semana": "S3·2",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 7
   },
   {
    "semana": "S3·2",
+   "dia": null,
    "etapa": "Commits",
    "valor": 48
   },
   {
    "semana": "S3·3",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 12
   },
   {
    "semana": "S3·3",
+   "dia": null,
    "etapa": "Commits",
    "valor": 144
   },
   {
    "semana": "S4·0 planning",
+   "dia": null,
    "etapa": "Tasks criadas",
    "valor": 0
   },
   {
    "semana": "S4·0 planning",
+   "dia": null,
    "etapa": "Commits",
    "valor": 0
   },
   {
    "semana": "S4·1",
+   "dia": null,
    "etapa": "Tasks criadas",
-   "valor": 16
+   "valor": 18
   },
   {
    "semana": "S4·1",
+   "dia": null,
    "etapa": "Commits",
-   "valor": 0
+   "valor": 1
   },
   {
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 34
   },
   {
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 11
   },
   {
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 65
   },
   {
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 28
   },
   {
    "semana": "S1",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 286
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 18
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 52
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 68
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 156
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 147
   },
   {
    "semana": "S2",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 14
   },
   {
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 37
   },
   {
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 21
   },
   {
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 14
   },
   {
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 124
   },
   {
    "semana": "S3",
+   "dia": null,
    "etapa": "Commits por pessoa",
    "valor": 40
+  },
+  {
+   "semana": "S4",
+   "dia": null,
+   "etapa": "Commits por pessoa",
+   "valor": 1
+  },
+  {
+   "semana": null,
+   "dia": "S1·07/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·07/09",
+   "etapa": "Ideal",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·08/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·08/09",
+   "etapa": "Ideal",
+   "valor": 259.1
+  },
+  {
+   "semana": null,
+   "dia": "S1·09/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·09/09",
+   "etapa": "Ideal",
+   "valor": 239.1
+  },
+  {
+   "semana": null,
+   "dia": "S1·10/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·10/09",
+   "etapa": "Ideal",
+   "valor": 219.2
+  },
+  {
+   "semana": null,
+   "dia": "S1·11/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·11/09",
+   "etapa": "Ideal",
+   "valor": 199.3
+  },
+  {
+   "semana": null,
+   "dia": "S1·14/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·14/09",
+   "etapa": "Ideal",
+   "valor": 179.4
+  },
+  {
+   "semana": null,
+   "dia": "S1·15/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·15/09",
+   "etapa": "Ideal",
+   "valor": 159.4
+  },
+  {
+   "semana": null,
+   "dia": "S1·16/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·16/09",
+   "etapa": "Ideal",
+   "valor": 139.5
+  },
+  {
+   "semana": null,
+   "dia": "S1·17/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·17/09",
+   "etapa": "Ideal",
+   "valor": 119.6
+  },
+  {
+   "semana": null,
+   "dia": "S1·18/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·18/09",
+   "etapa": "Ideal",
+   "valor": 99.6
+  },
+  {
+   "semana": null,
+   "dia": "S1·21/09",
+   "etapa": "Restante",
+   "valor": 279.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·21/09",
+   "etapa": "Ideal",
+   "valor": 79.7
+  },
+  {
+   "semana": null,
+   "dia": "S1·22/09",
+   "etapa": "Restante",
+   "valor": 197.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·22/09",
+   "etapa": "Ideal",
+   "valor": 59.8
+  },
+  {
+   "semana": null,
+   "dia": "S1·23/09",
+   "etapa": "Restante",
+   "valor": 103.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·23/09",
+   "etapa": "Ideal",
+   "valor": 39.9
+  },
+  {
+   "semana": null,
+   "dia": "S1·24/09",
+   "etapa": "Restante",
+   "valor": 31.0
+  },
+  {
+   "semana": null,
+   "dia": "S1·24/09",
+   "etapa": "Ideal",
+   "valor": 19.9
+  },
+  {
+   "semana": null,
+   "dia": "S1·25/09",
+   "etapa": "Restante",
+   "valor": 0
+  },
+  {
+   "semana": null,
+   "dia": "S1·25/09",
+   "etapa": "Ideal",
+   "valor": 0.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·05/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·05/10",
+   "etapa": "Ideal",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·06/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·06/10",
+   "etapa": "Ideal",
+   "valor": 254.4
+  },
+  {
+   "semana": null,
+   "dia": "S2·07/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·07/10",
+   "etapa": "Ideal",
+   "valor": 234.9
+  },
+  {
+   "semana": null,
+   "dia": "S2·08/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·08/10",
+   "etapa": "Ideal",
+   "valor": 215.3
+  },
+  {
+   "semana": null,
+   "dia": "S2·09/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·09/10",
+   "etapa": "Ideal",
+   "valor": 195.7
+  },
+  {
+   "semana": null,
+   "dia": "S2·12/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·12/10",
+   "etapa": "Ideal",
+   "valor": 176.1
+  },
+  {
+   "semana": null,
+   "dia": "S2·13/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·13/10",
+   "etapa": "Ideal",
+   "valor": 156.6
+  },
+  {
+   "semana": null,
+   "dia": "S2·14/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·14/10",
+   "etapa": "Ideal",
+   "valor": 137.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·15/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·15/10",
+   "etapa": "Ideal",
+   "valor": 117.4
+  },
+  {
+   "semana": null,
+   "dia": "S2·16/10",
+   "etapa": "Restante",
+   "valor": 274.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·16/10",
+   "etapa": "Ideal",
+   "valor": 97.9
+  },
+  {
+   "semana": null,
+   "dia": "S2·19/10",
+   "etapa": "Restante",
+   "valor": 255.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·19/10",
+   "etapa": "Ideal",
+   "valor": 78.3
+  },
+  {
+   "semana": null,
+   "dia": "S2·20/10",
+   "etapa": "Restante",
+   "valor": 213.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·20/10",
+   "etapa": "Ideal",
+   "valor": 58.7
+  },
+  {
+   "semana": null,
+   "dia": "S2·21/10",
+   "etapa": "Restante",
+   "valor": 176.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·21/10",
+   "etapa": "Ideal",
+   "valor": 39.1
+  },
+  {
+   "semana": null,
+   "dia": "S2·22/10",
+   "etapa": "Restante",
+   "valor": 96.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·22/10",
+   "etapa": "Ideal",
+   "valor": 19.6
+  },
+  {
+   "semana": null,
+   "dia": "S2·23/10",
+   "etapa": "Restante",
+   "valor": 46.0
+  },
+  {
+   "semana": null,
+   "dia": "S2·23/10",
+   "etapa": "Ideal",
+   "valor": 0.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·02/11",
+   "etapa": "Restante",
+   "valor": 148.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·02/11",
+   "etapa": "Ideal",
+   "valor": 154.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·03/11",
+   "etapa": "Restante",
+   "valor": 148.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·03/11",
+   "etapa": "Ideal",
+   "valor": 143.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·04/11",
+   "etapa": "Restante",
+   "valor": 148.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·04/11",
+   "etapa": "Ideal",
+   "valor": 132.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·05/11",
+   "etapa": "Restante",
+   "valor": 136.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·05/11",
+   "etapa": "Ideal",
+   "valor": 121.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·06/11",
+   "etapa": "Restante",
+   "valor": 124.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·06/11",
+   "etapa": "Ideal",
+   "valor": 110.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·09/11",
+   "etapa": "Restante",
+   "valor": 116.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·09/11",
+   "etapa": "Ideal",
+   "valor": 99.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·10/11",
+   "etapa": "Restante",
+   "valor": 109.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·10/11",
+   "etapa": "Ideal",
+   "valor": 88.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·11/11",
+   "etapa": "Restante",
+   "valor": 109.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·11/11",
+   "etapa": "Ideal",
+   "valor": 77.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·12/11",
+   "etapa": "Restante",
+   "valor": 104.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·12/11",
+   "etapa": "Ideal",
+   "valor": 66.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·13/11",
+   "etapa": "Restante",
+   "valor": 100.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·13/11",
+   "etapa": "Ideal",
+   "valor": 55.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·16/11",
+   "etapa": "Restante",
+   "valor": 50.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·16/11",
+   "etapa": "Ideal",
+   "valor": 44.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·17/11",
+   "etapa": "Restante",
+   "valor": 45.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·17/11",
+   "etapa": "Ideal",
+   "valor": 33.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·18/11",
+   "etapa": "Restante",
+   "valor": 44.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·18/11",
+   "etapa": "Ideal",
+   "valor": 22.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·19/11",
+   "etapa": "Restante",
+   "valor": 30.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·19/11",
+   "etapa": "Ideal",
+   "valor": 11.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·20/11",
+   "etapa": "Restante",
+   "valor": 30.0
+  },
+  {
+   "semana": null,
+   "dia": "S3·20/11",
+   "etapa": "Ideal",
+   "valor": 0.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·23/11",
+   "etapa": "Restante",
+   "valor": 71.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·23/11",
+   "etapa": "Ideal",
+   "valor": 71.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·24/11",
+   "etapa": "Restante",
+   "valor": 71.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·24/11",
+   "etapa": "Ideal",
+   "valor": 65.9
+  },
+  {
+   "semana": null,
+   "dia": "S4·25/11",
+   "etapa": "Restante",
+   "valor": 71.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·25/11",
+   "etapa": "Ideal",
+   "valor": 60.9
+  },
+  {
+   "semana": null,
+   "dia": "S4·26/11",
+   "etapa": "Restante",
+   "valor": 65.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·26/11",
+   "etapa": "Ideal",
+   "valor": 55.8
+  },
+  {
+   "semana": null,
+   "dia": "S4·27/11",
+   "etapa": "Restante",
+   "valor": 65.0
+  },
+  {
+   "semana": null,
+   "dia": "S4·27/11",
+   "etapa": "Ideal",
+   "valor": 50.7
   }
  ]
 }
