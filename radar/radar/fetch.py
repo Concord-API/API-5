@@ -27,12 +27,13 @@ query($owner: String!, $number: Int!, $cursor: String) {
           type
           content {
             ... on Issue {
-              number title state createdAt closedAt
+              number title state stateReason createdAt closedAt
               assignees(first: 10) { nodes { login } }
               comments(last: 20) { nodes { author { login } createdAt } }
               issueFieldValues(first: 20) {
                 nodes {
                   ... on IssueFieldSingleSelectValue { name field { ... on IssueFieldSingleSelect { name } } }
+                  ... on IssueFieldNumberValue { value field { ... on IssueFieldNumber { name } } }
                 }
               }
             }
@@ -45,6 +46,9 @@ query($owner: String!, $number: Int!, $cursor: String) {
             ... on ProjectV2ItemFieldSingleSelectValue { name }
           }
           semana: fieldValueByName(name: "Semana") {
+            ... on ProjectV2ItemFieldSingleSelectValue { name }
+          }
+          dia: fieldValueByName(name: "Dia") {
             ... on ProjectV2ItemFieldSingleSelectValue { name }
           }
           etapa: fieldValueByName(name: "Etapa") {

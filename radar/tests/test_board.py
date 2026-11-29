@@ -1,6 +1,7 @@
 from datetime import date
 
-from radar.board import Metric, days_in_status, known_options, known_weeks, plan_days, plan_metrics, plan_times
+from radar.board import (Board, Metric, days_in_status, known_days, known_options, known_weeks, plan_days, plan_metrics,
+                         plan_times)
 
 
 def task(item_id, status, since, state="OPEN", days=None):
@@ -93,3 +94,57 @@ def test_the_metric_of_each_person_is_a_different_item():
     assert creates == [Metric("S3", "Commits por pessoa", 2, "bia", "U2")]
     assert updates == [("M1", Metric("S3", "Commits por pessoa", 6, "ana", "U1"))]
     assert creates[0].title == "Commits por pessoa · S3 · bia"
+
+
+def test_the_title_of_a_burndown_metric_names_the_day():
+    assert Metric(None, "Restante", 12, dia="S4·23/11").title == "Restante · S4·23/11"
+
+
+def test_the_metric_of_each_day_is_a_different_item():
+    existing = [{"item_id": "M1", "semana": None, "dia": "S4·23/11", "etapa": "Restante", "valor": 73}]
+    metrics = [Metric(None, "Restante", 73, dia="S4·23/11"), Metric(None, "Restante", 70, dia="S4·24/11")]
+
+    creates, updates = plan_metrics(existing, metrics)
+
+    assert creates == [Metric(None, "Restante", 70, dia="S4·24/11")]
+    assert updates == []
+
+
+def test_skips_the_burndown_metrics_whose_day_has_no_option_on_the_board():
+    metrics = [Metric(None, "Ideal", 73, dia="S4·23/11"), Metric(None, "Ideal", 68, dia="S4·24/11")]
+
+    kept, skipped = known_days(metrics, {"S4·23/11": "o1"})
+
+    assert kept == [Metric(None, "Ideal", 73, dia="S4·23/11")]
+    assert skipped == ["S4·24/11"]
+
+
+class Recorder:
+    def __init__(self):
+        self.values = {}
+
+    def graphql(self, query, **variables):
+        if "addProjectV2DraftIssue" in query:
+            return {"addProjectV2DraftIssue": {"projectItem": {"id": "NEW"}}}
+        self.values[variables["field"]] = variables["value"]
+        return {}
+
+
+def fields(*names):
+    return {name: {"id": name, "options": {option: f"{name}:{option}" for option in options}}
+            for name, options in names}
+
+
+def test_a_burndown_metric_is_written_with_its_day_and_no_week():
+    client = Recorder()
+    board = Board(client, "P", fields(("Radar", ["Métrica"]), ("Semana", ["S4"]), ("Dia", ["S4·23/11"]),
+                                      ("Etapa", ["Restante"]), ("Valor", [])))
+
+    board.create_metric(Metric(None, "Restante", 73, dia="S4·23/11"))
+
+    assert client.values == {
+        "Radar": {"singleSelectOptionId": "Radar:Métrica"},
+        "Dia": {"singleSelectOptionId": "Dia:S4·23/11"},
+        "Etapa": {"singleSelectOptionId": "Etapa:Restante"},
+        "Valor": {"number": 73},
+    }
