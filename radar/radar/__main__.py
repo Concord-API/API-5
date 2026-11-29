@@ -9,7 +9,8 @@ import yaml
 
 from radar import fetch
 from radar.alerts import Rules, current_sprint, last_commits, marker, next_step, plan_alerts, render
-from radar.board import Board, known_options, known_weeks, plan_days, plan_metrics, plan_times, task_days
+from radar.board import Board, known_days, known_options, known_weeks, plan_days, plan_metrics, plan_times, task_days
+from radar.burndown import burndown_metrics
 from radar.collect import build_snapshot
 from radar.github import GitHub
 from radar.issue import Tracker
@@ -83,10 +84,15 @@ def run(client: GitHub, config: dict, root: Path, out: Path, dry_run: bool) -> d
         write for write in plan_times(stories, current_stories)
         if known_options([write], project["fields"].get(write[1], {}).get("options", {}))
     ]
-    snapshot["computed"] = [{"semana": m.semana, "etapa": m.etapa, "valor": m.valor} for m in metrics]
+    burndown = burndown_metrics(snapshot, sprints, today, timezone)
+    snapshot["computed"] = [
+        {"semana": m.semana, "dia": m.dia, "etapa": m.etapa, "valor": m.valor} for m in metrics + burndown
+    ]
     week_options = project["fields"].get("Semana", {}).get("options", {})
+    day_options = project["fields"].get("Dia", {}).get("options", {})
     metrics, skipped_weeks = known_weeks(metrics, week_options)
-    creates, updates = plan_metrics(snapshot["metrics"], metrics)
+    burndown, skipped_days = known_days(burndown, day_options)
+    creates, updates = plan_metrics(snapshot["metrics"], metrics + burndown)
 
     out.mkdir(parents=True, exist_ok=True)
     (out / f"{snapshot['date']}.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -118,6 +124,7 @@ def run(client: GitHub, config: dict, root: Path, out: Path, dry_run: bool) -> d
         "metrics_created": len(creates),
         "metrics_updated": len(updates),
         "weeks_without_option": skipped_weeks,
+        "days_without_option": skipped_days,
         "dry_run": dry_run,
     }
 
