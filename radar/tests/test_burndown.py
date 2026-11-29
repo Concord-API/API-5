@@ -22,13 +22,13 @@ def values(metrics, etapa):
     return {metric.dia: metric.valor for metric in metrics if metric.etapa == etapa}
 
 
-def test_each_weekday_of_the_sprint_is_a_day_in_order():
+def test_each_day_of_the_sprint_is_a_day_in_order_weekends_included():
     days = sprint_days(S4)
 
     assert days[0] == ("S4·23/11", date(2026, 11, 23))
     assert days[-1] == ("S4·11/12", date(2026, 12, 11))
-    assert len(days) == 15
-    assert ("S4·28/11", date(2026, 11, 28)) not in days
+    assert len(days) == 19
+    assert ("S4·28/11", date(2026, 11, 28)) in days
 
 
 def test_the_remaining_hours_drop_on_the_local_day_the_task_went_to_done():
@@ -44,11 +44,12 @@ def test_the_remaining_hours_drop_on_the_local_day_the_task_went_to_done():
 
 
 def test_the_ideal_line_falls_linearly_to_zero_on_the_last_day():
-    metrics = burndown_metrics(snapshot(task(1, 6), task(2, 3)), [S3], date(2026, 11, 13), TZ)
+    metrics = burndown_metrics(snapshot(task(1, 6), task(2, 5)), [S3], date(2026, 11, 13), TZ)
 
     ideal = values(metrics, IDEAL)
-    assert ideal["S3·02/11"] == 9
-    assert ideal["S3·06/11"] == 5
+    assert ideal["S3·02/11"] == 11
+    assert ideal["S3·06/11"] == 7
+    assert ideal["S3·08/11"] == 5
     assert ideal["S3·13/11"] == 0
 
 
@@ -81,5 +82,17 @@ def test_past_sprints_are_rebuilt_from_the_board():
         task(2, 2, sprint=4),
     ), [S3, S4], date(2026, 11, 23), TZ)
 
-    assert len(values(metrics, REMAINING)) == 10 + 1
+    assert len(values(metrics, REMAINING)) == 12 + 1
     assert Metric(None, REMAINING, 0, dia="S3·13/11") in metrics
+
+
+def test_a_task_done_on_a_weekend_drops_on_that_day():
+    metrics = burndown_metrics(snapshot(
+        task(1, 3, sprint=4, status="Done", since="2026-11-29T00:35:00Z"),
+        task(2, 4, sprint=4),
+    ), [S4], date(2026, 11, 29), TZ)
+
+    remaining = values(metrics, REMAINING)
+    assert remaining["S4·27/11"] == 7
+    assert remaining["S4·28/11"] == 4
+    assert remaining["S4·29/11"] == 4
