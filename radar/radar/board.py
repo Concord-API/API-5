@@ -7,11 +7,12 @@ DONE = "Done"
 
 @dataclass(frozen=True)
 class Metric:
-    semana: str
+    semana: str | None
     etapa: str
     valor: float
     pessoa: str | None = None
     pessoa_id: str | None = field(default=None, compare=False)
+    dia: str | None = None
 
     @property
     def title(self) -> str:
