@@ -6,7 +6,7 @@ code_repos:
   - API5-Frontend
   - API5-Pipeline
 timezone: America/Sao_Paulo
-sprint_backlogs: sprint*/sprint-backlog.md
+sprint_backlogs: Documentation/Sprint*/sprint-backlog.md
 alerts:
   title: "🚨 Travas de hoje"
   master: joaoandrade17
