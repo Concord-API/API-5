@@ -6,6 +6,7 @@ from radar.sprints import Sprint
 
 METRIC = "Métrica"
 SPRINT_FIELD = "Sprint"
+HOURS_FIELD = "Horas"
 SPRINT_NUMBER = re.compile(r"(\d+)")
 STORY_TITLE = re.compile(r"^(US-\d+)\b")
 
@@ -20,6 +21,13 @@ def _sprint(content):
             number = SPRINT_NUMBER.search(value["name"])
             return int(number.group(1)) if number else None
     return None
+
+
+def _hours(content):
+    for value in content.get("issueFieldValues", {}).get("nodes", []):
+        if value.get("field", {}).get("name") == HOURS_FIELD and value.get("value") is not None:
+            return value["value"]
+    return 0
 
 
 def _task(item):
@@ -40,6 +48,8 @@ def _task(item):
         "status_since": _value(item["status"], "updatedAt"),
         "assignees": [node["login"] for node in content["assignees"]["nodes"]],
         "sprint": _sprint(content),
+        "hours": _hours(content),
+        "state_reason": content.get("stateReason"),
         "days_in_status": None,
     }
 
@@ -68,6 +78,7 @@ def _metric(item):
     return {
         "item_id": item["id"],
         "semana": _value(item["semana"], "name"),
+        "dia": _value(item.get("dia"), "name"),
         "etapa": _value(item["etapa"], "name"),
         "valor": _value(item["valor"], "number"),
         "pessoa": next((node["login"] for node in item["content"].get("assignees", {}).get("nodes", [])), None),
