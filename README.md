@@ -2,7 +2,7 @@
 > (Latin: reason, ground). From ratio decidendi — the determining ground of a judicial
 > decision, what actually repeats and becomes a pattern.
 
-See the portuguese(br) version of the documentation [here](Docs/pt_br/README.md)
+See the portuguese(br) version of the documentation [here](Documentation/pt_br/README.md)
 
 ![home](Assets/home.jpeg)
 
@@ -14,19 +14,19 @@ See the portuguese(br) version of the documentation [here](Docs/pt_br/README.md)
   - [Estimate Scale](#estimation-scale)
   - [MoSCoW](#moscow)
   - [Out of scope](#out-of-scope)
-- [Acceptance Criteria](Docs/Scrum/acceptance-criteria.md)
-- [DoD](Docs/Scrum/definition-of-done.md)
-- [DoR](Docs/Scrum/definition-of-ready.md)
-- [Task Model](Docs/Scrum/task-model.md)
-- [Product Goal](Docs/Scrum/product-goal.md)
-- [Functional Requirements](Docs/functional-requirements.md)
-- [Non Functional Requirements](Docs/non-functional-requirements.md)
-- [DevOps](Docs/DevOps/README.md)
+- [Acceptance Criteria](Documentation/Scrum/acceptance-criteria.md)
+- [DoD](Documentation/Scrum/definition-of-done.md)
+- [DoR](Documentation/Scrum/definition-of-ready.md)
+- [Task Model](Documentation/Scrum/task-model.md)
+- [Product Goal](Documentation/Scrum/product-goal.md)
+- [Functional Requirements](Documentation/Requirements/functional-requirements.md)
+- [Non Functional Requirements](Documentation/Requirements/non-functional-requirements.md)
+- [DevOps](Documentation/DevOps/README.md)
 - [Team](#team)
 - [How to contribute](#how-to-contribute)
   - [Branches](#branches)
   - [Commits](#commits)
-- [Dimensional Model](Docs/dimensional-model.svg)
+- [Dimensional Model](Documentation/Data/dimensional-model.svg)
 
 ## Introduction
 Ratio sets out to eliminate the manual, fragmented work of case law analysis that keeps lawyers and judges from reliably identifying where the courts stand on a given thesis — letting them quickly assess its acceptance, recurrence and degree of consolidation to ground legal decisions and strategies. It does so by centralising and analysing case law, precedents and legal scholarship from TJSP, TJRJ, TJMG, STJ and STF in a legal Data Warehouse, with semantic search by topic and the generation of indicators and decision patterns traceable back to their original sources.
@@ -43,30 +43,30 @@ Ratio sets out to eliminate the manual, fragmented work of case law analysis tha
 
 | ID | Priority | Sprint | Description | Estimate |
 | --- | --- | --- | --- | --- |
-| [**US-01**](Docs/Scrum/acceptance-criteria.md#us-01--natural-language-topic-search) | Must | 1 | As a **user**, I want to type my case's topic in natural language and get curated legal topics — not a list of cases — so that I can find out how it is being decided without digging through one ruling at a time | 8 |
-| [**US-02**](Docs/Scrum/acceptance-criteria.md#us-02--results-ordered-by-strength-of-understanding) | Must | 1 | As a **user**, I want results ordered by how settled the understanding is, and not by text relevance, so that I find first what supports my thesis | 2 |
-| [**US-09**](Docs/Scrum/acceptance-criteria.md#us-09--read-the-understanding-in-prose) | Must | 1 | As a **user**, I want to read the topic's understanding in prose, opening with the number that answers the question and with the case count next to every percentage, so that I understand the pattern without opening a table | 8 |
-| [**US-10**](Docs/Scrum/acceptance-criteria.md#us-10--see-the-outcome-distribution-as-a-figure) | Must | 1 | As a **user**, I want to see the distribution of outcomes for the topic in a figure with the source stated, so that I can see at a glance how much is upheld, partially upheld and dismissed | 5 |
-| [**US-21**](Docs/Scrum/acceptance-criteria.md#us-21--know-what-to-cite-beyond-case-law) | Must | 1 | As a **user**, I want to see the legal scholarship related to the topic, with author, work and a link to the article when there is one, so that I know what to cite beyond case law | 8 |
-| [**US-24**](Docs/Scrum/acceptance-criteria.md#us-24--know-the-coverage-scope) | Must | 1 | As a **user**, I want every screen to make clear that the data covers TJSP, TJRJ, TJMG, STJ and STF, so that I do not draw a nationwide conclusion from a percentage that reflects only these five courts | 2 |
-| [**US-25**](Docs/Scrum/acceptance-criteria.md#us-25--know-the-source-and-date-of-every-number) | Must | 1 | As a **user**, I want to know the source and the extraction date of every number I am seeing, so that I know exactly what I am citing | 3 |
-| [**US-26**](Docs/Scrum/acceptance-criteria.md#us-26--see-no-data-explained-instead-of-an-empty-field) | Must | 1 | As a **user**, I want the screen to tell me what does not exist and why, instead of showing an empty field or a plausible value, so that I do not build a filing on data that does not exist | 3 |
-| [**US-03**](Docs/Scrum/acceptance-criteria.md#us-03--compare-theses-in-the-result-list) | Must | 2 | As a **user**, I want to see in each result the score, the area of law, the thesis title, a short summary, the courts, the volume, the period, the last decision and the favourable percentage, so that I can compare theses before opening any of them | 8 |
-| [**US-04**](Docs/Scrum/acceptance-criteria.md#us-04--filter-results-to-the-shape-of-my-case) | Must | 2 | As a **user**, I want to filter results by court, period, instance and minimum strength, seeing how many cases each court has, so that I can narrow the list down to my case | 5 |
-| [**US-06**](Docs/Scrum/acceptance-criteria.md#us-06--the-0-to-100-score) | Must | 2 | As a **user**, I want a 0-to-100 score telling me how settled the understanding on the topic is, so that I know whether the thesis is worth arguing or is an open fight | 8 |
-| [**US-07**](Docs/Scrum/acceptance-criteria.md#us-07--the-grade-in-legal-language) | Must | 2 | As a **user**, I want the score to come with a grade in language that already exists in the legal field — Consolidada, Dominante, Em formação, Divergente — so that I do not have to interpret an invented scale | 2 |
-| [**US-11**](Docs/Scrum/acceptance-criteria.md#us-11--see-the-alignment-evolve-over-time) | Must | 2 | As a **user**, I want to see how the topic's alignment evolved year by year, with the trend sentence, so that I know whether the understanding is settling or shifting | 5 |
-| [**US-12**](Docs/Scrum/acceptance-criteria.md#us-12--see-the-alignment-per-court) | Must | 2 | As a **user**, I want to see the topic's alignment by court, so that I know whether the thesis holds the same in São Paulo, Rio de Janeiro, Minas Gerais and the superior courts (STJ and STF) | 3 |
-| [**US-14**](Docs/Scrum/acceptance-criteria.md#us-14--compare-each-courts-behaviour) | Must | 2 | As a **user**, I want a table of each court's behaviour — decisions, alignment and date of the latest one — so that I can compare my court with the others | 3 |
-| [**US-15**](Docs/Scrum/acceptance-criteria.md#us-15--check-the-sample-of-cases-behind-the-topic) | Must | 2 | As a **user**, I want an auditable sample of the cases behind the topic, with panel, date and outcome, so that I can check the cases before citing them | 5 |
-| [**US-17**](Docs/Scrum/acceptance-criteria.md#us-17--know-whether-the-courts-panels-diverge) | Should | 2 | As a **user**, I want to know whether the panels of my court are deciding alike, so that I can spot internal divergence before deciding | 5 |
-| [**US-27**](Docs/Scrum/acceptance-criteria.md#us-27--export-the-topics-decisions) | Should | 3 | As a **user**, I want to export to CSV the decisions that support the topic, so that I can work the data outside the tool | 5 |
-| [**US-28**](Docs/Scrum/acceptance-criteria.md#us-28--copy-the-citation-ready-to-paste) | Should | 3 | As a **user**, I want to copy the topic's citation already with the source, the extraction date, the scope and the `n`, so that I can paste it without retyping | 3 |
-| [**US-39**](Docs/Scrum/acceptance-criteria.md#us-39--see-the-case-data-inside-ratio) | Should | 3 | As a **user**, I want to see the data of each case in the sample inside Ratio, taken from the court's own site, so that I can check the case without leaving the product | 5 |
-| [**US-40**](Docs/Scrum/acceptance-criteria.md#us-40--see-the-court-rulings-behind-the-topic) | Should | 3 | As a **user**, I want to see the rulings that make up the topic's case law, with court, judging body, date, summary and a link to the court's page, in the same table pattern as the cases, so that I can read how the courts decided and not only count the cases | 8 |
-| [**US-41**](Docs/Scrum/acceptance-criteria.md#us-41--see-the-qualified-precedents-related-to-the-topic) | Should | 3 | As a **user**, I want to see the qualified precedents related to the topic — súmulas, temas repetitivos, IRDR, IAC and repercussão geral — with type, number, court, thesis and status, so that I know what binds the courts on this topic and not only how they have decided | 8 |
-| [**US-42**](Docs/Scrum/acceptance-criteria.md#us-42--see-which-topics-have-shifted) | Should | 4 | As a **user**, I want to see which topics have shifted in the last two years, with the rate and the case count of each period, so that I know which understandings are turning before I rely on older decisions | 8 |
-| [**US-43**](Docs/Scrum/acceptance-criteria.md#us-43--see-the-topic-before-and-after-the-binding-thesis) | Should | 4 | As a **user**, I want to see on the topic's yearly chart the date the STJ judged the related repetitive theme, and how the topic's cases were decided before and after it, so that I know whether the courts changed course after the binding thesis | 8 |
+| [**US-01**](Documentation/Scrum/acceptance-criteria.md#us-01--natural-language-topic-search) | Must | 1 | As a **user**, I want to type my case's topic in natural language and get curated legal topics — not a list of cases — so that I can find out how it is being decided without digging through one ruling at a time | 8 |
+| [**US-02**](Documentation/Scrum/acceptance-criteria.md#us-02--results-ordered-by-strength-of-understanding) | Must | 1 | As a **user**, I want results ordered by how settled the understanding is, and not by text relevance, so that I find first what supports my thesis | 2 |
+| [**US-09**](Documentation/Scrum/acceptance-criteria.md#us-09--read-the-understanding-in-prose) | Must | 1 | As a **user**, I want to read the topic's understanding in prose, opening with the number that answers the question and with the case count next to every percentage, so that I understand the pattern without opening a table | 8 |
+| [**US-10**](Documentation/Scrum/acceptance-criteria.md#us-10--see-the-outcome-distribution-as-a-figure) | Must | 1 | As a **user**, I want to see the distribution of outcomes for the topic in a figure with the source stated, so that I can see at a glance how much is upheld, partially upheld and dismissed | 5 |
+| [**US-21**](Documentation/Scrum/acceptance-criteria.md#us-21--know-what-to-cite-beyond-case-law) | Must | 1 | As a **user**, I want to see the legal scholarship related to the topic, with author, work and a link to the article when there is one, so that I know what to cite beyond case law | 8 |
+| [**US-24**](Documentation/Scrum/acceptance-criteria.md#us-24--know-the-coverage-scope) | Must | 1 | As a **user**, I want every screen to make clear that the data covers TJSP, TJRJ, TJMG, STJ and STF, so that I do not draw a nationwide conclusion from a percentage that reflects only these five courts | 2 |
+| [**US-25**](Documentation/Scrum/acceptance-criteria.md#us-25--know-the-source-and-date-of-every-number) | Must | 1 | As a **user**, I want to know the source and the extraction date of every number I am seeing, so that I know exactly what I am citing | 3 |
+| [**US-26**](Documentation/Scrum/acceptance-criteria.md#us-26--see-no-data-explained-instead-of-an-empty-field) | Must | 1 | As a **user**, I want the screen to tell me what does not exist and why, instead of showing an empty field or a plausible value, so that I do not build a filing on data that does not exist | 3 |
+| [**US-03**](Documentation/Scrum/acceptance-criteria.md#us-03--compare-theses-in-the-result-list) | Must | 2 | As a **user**, I want to see in each result the score, the area of law, the thesis title, a short summary, the courts, the volume, the period, the last decision and the favourable percentage, so that I can compare theses before opening any of them | 8 |
+| [**US-04**](Documentation/Scrum/acceptance-criteria.md#us-04--filter-results-to-the-shape-of-my-case) | Must | 2 | As a **user**, I want to filter results by court, period, instance and minimum strength, seeing how many cases each court has, so that I can narrow the list down to my case | 5 |
+| [**US-06**](Documentation/Scrum/acceptance-criteria.md#us-06--the-0-to-100-score) | Must | 2 | As a **user**, I want a 0-to-100 score telling me how settled the understanding on the topic is, so that I know whether the thesis is worth arguing or is an open fight | 8 |
+| [**US-07**](Documentation/Scrum/acceptance-criteria.md#us-07--the-grade-in-legal-language) | Must | 2 | As a **user**, I want the score to come with a grade in language that already exists in the legal field — Consolidada, Dominante, Em formação, Divergente — so that I do not have to interpret an invented scale | 2 |
+| [**US-11**](Documentation/Scrum/acceptance-criteria.md#us-11--see-the-alignment-evolve-over-time) | Must | 2 | As a **user**, I want to see how the topic's alignment evolved year by year, with the trend sentence, so that I know whether the understanding is settling or shifting | 5 |
+| [**US-12**](Documentation/Scrum/acceptance-criteria.md#us-12--see-the-alignment-per-court) | Must | 2 | As a **user**, I want to see the topic's alignment by court, so that I know whether the thesis holds the same in São Paulo, Rio de Janeiro, Minas Gerais and the superior courts (STJ and STF) | 3 |
+| [**US-14**](Documentation/Scrum/acceptance-criteria.md#us-14--compare-each-courts-behaviour) | Must | 2 | As a **user**, I want a table of each court's behaviour — decisions, alignment and date of the latest one — so that I can compare my court with the others | 3 |
+| [**US-15**](Documentation/Scrum/acceptance-criteria.md#us-15--check-the-sample-of-cases-behind-the-topic) | Must | 2 | As a **user**, I want an auditable sample of the cases behind the topic, with panel, date and outcome, so that I can check the cases before citing them | 5 |
+| [**US-17**](Documentation/Scrum/acceptance-criteria.md#us-17--know-whether-the-courts-panels-diverge) | Should | 2 | As a **user**, I want to know whether the panels of my court are deciding alike, so that I can spot internal divergence before deciding | 5 |
+| [**US-27**](Documentation/Scrum/acceptance-criteria.md#us-27--export-the-topics-decisions) | Should | 3 | As a **user**, I want to export to CSV the decisions that support the topic, so that I can work the data outside the tool | 5 |
+| [**US-28**](Documentation/Scrum/acceptance-criteria.md#us-28--copy-the-citation-ready-to-paste) | Should | 3 | As a **user**, I want to copy the topic's citation already with the source, the extraction date, the scope and the `n`, so that I can paste it without retyping | 3 |
+| [**US-39**](Documentation/Scrum/acceptance-criteria.md#us-39--see-the-case-data-inside-ratio) | Should | 3 | As a **user**, I want to see the data of each case in the sample inside Ratio, taken from the court's own site, so that I can check the case without leaving the product | 5 |
+| [**US-40**](Documentation/Scrum/acceptance-criteria.md#us-40--see-the-court-rulings-behind-the-topic) | Should | 3 | As a **user**, I want to see the rulings that make up the topic's case law, with court, judging body, date, summary and a link to the court's page, in the same table pattern as the cases, so that I can read how the courts decided and not only count the cases | 8 |
+| [**US-41**](Documentation/Scrum/acceptance-criteria.md#us-41--see-the-qualified-precedents-related-to-the-topic) | Should | 3 | As a **user**, I want to see the qualified precedents related to the topic — súmulas, temas repetitivos, IRDR, IAC and repercussão geral — with type, number, court, thesis and status, so that I know what binds the courts on this topic and not only how they have decided | 8 |
+| [**US-42**](Documentation/Scrum/acceptance-criteria.md#us-42--see-which-topics-have-shifted) | Should | 4 | As a **user**, I want to see which topics have shifted in the last two years, with the rate and the case count of each period, so that I know which understandings are turning before I rely on older decisions | 8 |
+| [**US-43**](Documentation/Scrum/acceptance-criteria.md#us-43--see-the-topic-before-and-after-the-binding-thesis) | Should | 4 | As a **user**, I want to see on the topic's yearly chart the date the STJ judged the related repetitive theme, and how the topic's cases were decided before and after it, so that I know whether the courts changed course after the binding thesis | 8 |
 | **US-13** | Could | 3 | As a **user**, I want the tab I am viewing to be reflected in the URL, so that I can send a colleague the exact link to the part I want to show | 5 |
 
 
