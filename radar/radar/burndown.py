@@ -10,13 +10,9 @@ NOT_PLANNED = "NOT_PLANNED"
 
 
 def sprint_days(sprint: Sprint) -> list[tuple[str, date]]:
-    days = []
-    day = sprint.start
-    while day <= sprint.end:
-        if day.weekday() < 5:
-            days.append((f"S{sprint.number}·{day:%d/%m}", day))
-        day += timedelta(days=1)
-    return days
+    total = (sprint.end - sprint.start).days + 1
+    days = [sprint.start + timedelta(days=offset) for offset in range(total)]
+    return [(f"S{sprint.number}·{day:%d/%m}", day) for day in days]
 
 
 def _done_on(task: dict, timezone: str) -> date | None:
