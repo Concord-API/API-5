@@ -7,7 +7,7 @@ SPRINTS = [Sprint(3, date(2026, 11, 2), date(2026, 11, 22))]
 
 
 def issue_item(item_id, number, title, status=None, status_since=None, closed_at=None, assignees=(), sprint=None,
-               comments=()):
+               comments=(), hours=None, state_reason=None):
     return {
         "id": item_id,
         "type": "ISSUE",
@@ -17,10 +17,12 @@ def issue_item(item_id, number, title, status=None, status_since=None, closed_at
             "state": "CLOSED" if closed_at else "OPEN",
             "createdAt": "2026-11-03T13:00:00Z",
             "closedAt": closed_at,
+            "stateReason": state_reason,
             "assignees": {"nodes": [{"login": login} for login in assignees]},
             "comments": {"nodes": [{"author": {"login": login}, "createdAt": at} for login, at in comments]},
             "issueFieldValues": {"nodes": [{"name": "Alta", "field": {"name": "Prioridade"}}]
-                                 + ([{"name": sprint, "field": {"name": "Sprint"}}] if sprint else [])},
+                                 + ([{"name": sprint, "field": {"name": "Sprint"}}] if sprint else [])
+                                 + ([{"value": hours, "field": {"name": "Horas"}}] if hours is not None else [])},
         },
         "status": {"name": status, "updatedAt": status_since} if status else None,
         "radar": None,
@@ -31,14 +33,15 @@ def issue_item(item_id, number, title, status=None, status_since=None, closed_at
     }
 
 
-def metric_item(item_id, semana, etapa, valor):
+def metric_item(item_id, semana, etapa, valor, dia=None):
     return {
         "id": item_id,
         "type": "DRAFT_ISSUE",
         "content": {"title": f"{etapa} · {semana}", "assignees": {"nodes": []}},
         "status": None,
         "radar": {"name": "Métrica"},
-        "semana": {"name": semana},
+        "semana": {"name": semana} if semana else None,
+        "dia": {"name": dia} if dia else None,
         "etapa": {"name": etapa},
         "valor": {"number": valor},
         "dias": None,
@@ -69,7 +72,7 @@ def snapshot(items=(), pulls=None):
 def test_keeps_only_the_tasks_of_the_board():
     result = snapshot([
         issue_item("I1", 401, "27.3 Add the CSV export endpoint", "Todo", "2026-11-04T12:00:00Z", assignees=["ana"],
-                   sprint="Sprint 3"),
+                   sprint="Sprint 3", hours=3),
         issue_item("I2", 327, "US-27 — As a user, I want to export to CSV"),
         issue_item("I3", 245, "DevOps"),
         issue_item("I4", 382, "DVP-70 Add the Radar workflow", "Done", "2026-11-15T12:00:00Z", closed_at="2026-11-15T12:00:00Z"),
@@ -90,16 +93,20 @@ def test_keeps_only_the_tasks_of_the_board():
         "status_since": "2026-11-04T12:00:00Z",
         "assignees": ["ana"],
         "sprint": 3,
+        "hours": 3,
+        "state_reason": None,
         "days_in_status": None,
     }
     assert result["tasks"][1]["sprint"] is None
+    assert result["tasks"][1]["hours"] == 0
 
 
 def test_keeps_the_metric_items_apart_from_the_tasks():
     result = snapshot([metric_item("M1", "S3·1", "Commits", 44)])
 
     assert result["tasks"] == []
-    assert result["metrics"] == [{"item_id": "M1", "semana": "S3·1", "etapa": "Commits", "valor": 44, "pessoa": None}]
+    assert result["metrics"] == [
+        {"item_id": "M1", "semana": "S3·1", "dia": None, "etapa": "Commits", "valor": 44, "pessoa": None}]
 
 
 def test_links_each_pull_request_to_its_task_with_first_commit_and_first_review():
@@ -174,3 +181,20 @@ def test_the_comments_on_a_task_and_the_last_move_of_its_card_are_work_of_its_pe
         {"date": "2026-11-12T12:00:00Z", "author": "bia"},
         {"date": "2026-11-13T12:00:00Z", "author": "caio"},
     ]
+
+
+def test_keeps_the_day_of_a_burndown_metric_item():
+    result = snapshot([metric_item("M3", None, "Restante", 12, dia="S3·02/11")])
+
+    assert result["metrics"] == [
+        {"item_id": "M3", "semana": None, "dia": "S3·02/11", "etapa": "Restante", "valor": 12, "pessoa": None}]
+
+
+def test_keeps_why_a_task_was_closed():
+    result = snapshot([
+        issue_item("I1", 401, "27.3 Add the CSV export endpoint", "Done", "2026-11-15T12:00:00Z",
+                   closed_at="2026-11-15T12:00:00Z", state_reason="NOT_PLANNED", hours=2),
+    ])
+
+    assert result["tasks"][0]["state_reason"] == "NOT_PLANNED"
+    assert result["tasks"][0]["hours"] == 2

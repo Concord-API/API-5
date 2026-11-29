@@ -7,15 +7,16 @@ DONE = "Done"
 
 @dataclass(frozen=True)
 class Metric:
-    semana: str
+    semana: str | None
     etapa: str
     valor: float
     pessoa: str | None = None
     pessoa_id: str | None = field(default=None, compare=False)
+    dia: str | None = None
 
     @property
     def title(self) -> str:
-        title = f"{self.etapa} · {self.semana}"
+        title = f"{self.etapa} · {self.dia or self.semana}"
         return f"{title} · {self.pessoa}" if self.pessoa else title
 
 
@@ -40,10 +41,10 @@ def plan_days(tasks: list[dict], current: dict[str, float], today: date, timezon
 
 
 def plan_metrics(existing: list[dict], metrics: list[Metric]) -> tuple[list[Metric], list[tuple[str, Metric]]]:
-    on_board = {(item["semana"], item["etapa"], item.get("pessoa")): item for item in existing}
+    on_board = {(item["semana"], item.get("dia"), item["etapa"], item.get("pessoa")): item for item in existing}
     creates, updates = [], []
     for metric in metrics:
-        item = on_board.get((metric.semana, metric.etapa, metric.pessoa))
+        item = on_board.get((metric.semana, metric.dia, metric.etapa, metric.pessoa))
         if not item:
             creates.append(metric)
         elif item["valor"] != metric.valor:
@@ -67,6 +68,12 @@ def known_options(writes: list[tuple], options: dict[str, str]) -> list[tuple]:
 def known_weeks(metrics: list[Metric], options: dict[str, str]) -> tuple[list[Metric], list[str]]:
     kept = [metric for metric in metrics if metric.semana in options]
     skipped = sorted({metric.semana for metric in metrics if metric.semana not in options})
+    return kept, skipped
+
+
+def known_days(metrics: list[Metric], options: dict[str, str]) -> tuple[list[Metric], list[str]]:
+    kept = [metric for metric in metrics if metric.dia in options]
+    skipped = sorted({metric.dia for metric in metrics if metric.dia not in options})
     return kept, skipped
 
 
@@ -125,7 +132,10 @@ class Board:
         result = self.client.graphql(ADD_DRAFT, project=self.project_id, title=metric.title, assignees=assignees)
         item_id = result["addProjectV2DraftIssue"]["projectItem"]["id"]
         self._set(item_id, "Radar", self._option("Radar", "Métrica"))
-        self._set(item_id, "Semana", self._option("Semana", metric.semana))
+        if metric.dia:
+            self._set(item_id, "Dia", self._option("Dia", metric.dia))
+        else:
+            self._set(item_id, "Semana", self._option("Semana", metric.semana))
         self._set(item_id, "Etapa", self._option("Etapa", metric.etapa))
         self._set(item_id, "Valor", {"number": metric.valor})
 
