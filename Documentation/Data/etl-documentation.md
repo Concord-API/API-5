@@ -242,6 +242,18 @@ Rulings are tied to themes in `bridge_theme_ruling` by `pipeline/ruling_link.py`
 - When the number of a ruling has 20 digits (a CNJ number), the ruling is tied to the themes of that case, through `dim_case`, `bridge_case_subject` and `bridge_theme_subject`, with `link_method` `cnj_exact`.
 - The rulings left untied are tied by similarity between the summary and the theme name, with the same method and threshold as doctrine (`embedding_cosine+lexical`, cosine similarity of at least 0.55), plus the lexical match of the distinctive words of the theme name. Only the subject part of the summary heading is compared, without its procedural parts, and themes named after a TPU area are left out. Each ruling is tied to at most 3 themes, and each row stores `similarity` and `similarity_threshold`.
 
+### 3.11 Shifting topics
+
+The materialized view `dw.theme_shift` points out the topics whose understanding turned in the last two years (US-42). It is created by the API migrations (V031 to V033) and filled by the load's `REFRESH`, like the other views; the pipeline has no step of its own for it, and no language model takes part (D-37).
+
+- **Fixed windows** by decision year: the earlier one, 2021–2024, and the recent one, 2025–2026.
+- **Rate of each window:** the share of *procedente* outcomes (partially upheld counts as upheld) among the cases judged on the merits, summing the window's rows of `dw.theme_by_year`. Appeal decisions are left out.
+- **`n` floor:** each window needs at least 20 judged cases (`strength_config.min_judged_for_shift`, D-32). Below that in either window, the topic does not show.
+- **Test:** a two-proportion test with the pooled rate of both windows. A topic only counts as a shift when p is below 0.05 (`strength_config.shift_max_p_value`) **and** the rates differ by at least 20 points (`strength_config.shift_min_points`). The three thresholds come from the column default, because the load writes `strength_config` without them.
+- **Grain:** one row per topic that passes the rule, with the upheld count, judged count and rate of each window, the signed difference (`rate_difference`, recent minus earlier, which gives the direction) and the `p_value`.
+
+The API exposes the list at `GET /api/themes/shifts` and each topic's shift in the `shift` field of the search and of the detail, always with both rates and the `n` of each window.
+
 ## 4. Data load (Load)
 
 ### Destination model
@@ -255,8 +267,7 @@ The destination is PostgreSQL 16 (ICU locale `pt-BR`, extensions `unaccent` and 
 | Bridges | `bridge_case_subject`, `bridge_subject_doctrine`, `bridge_subject_precedent`, `bridge_theme_precedent`, `bridge_theme_ruling`, `bridge_theme_subject` |
 | Case data from the court site | `case_site_detail` (one row per collected case) and `case_site_movement` (its public movements) |
 | Support tables | `search_synonym`, `strength_config`, `theme_narrative` |
-| Materialized views | `case_current_result`, `data_provenance`, `theme_outcome_distribution`, `theme_strength`, `theme_summary` |
-| View | `theme_provenance` |
+| Materialized views | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
 
 Working schemas in the load database: `raw` (original payloads, including `stj_precedent`, `stj_ruling` and `court_site_case`, kept so a reload never needs to go back to the sources), `staging` (flattened records) and `etl` (the theme registry). Only `dw` goes to the destination.
 
@@ -394,6 +405,8 @@ The `Pipeline CI` workflow (`.github/workflows/ci.yml`) runs on pull requests to
 | One case can be decided in a state court and in the STJ | The manifest counts cases decided in more than one court, and the rule is that such a case counts once, in the court of the last decision (D-41) |
 | STJ decisions come with the minister or an internal body, not the panel | The panel is derived from the body name or from the minister's membership dates in `stj_panels.json`; the manifest reports bodies that could not be mapped |
 | A numeric percentage over a handful of decisions misleads | Below the minimum number of judged cases, texts show the count instead of a percentage (D-32) |
+| A rate difference over few decisions may be just noise | A topic only counts as a shift with at least 20 judged cases in each window, p < 0.05 in the two-proportion test and a difference of at least 20 points |
+| A topic with appeal decisions only has zero merit judgments in a window, and the `theme_shift` `REFRESH` divided by zero, which would break the whole load | Every division in the view is guarded against zero (V033), and the topic with no judged cases is left out |
 | A language model in the load would make numbers unverifiable | No model is called in the automatic load; narratives are templates over `dw` numbers, and every number comes from a `SELECT` (D-37) |
 | Penal matters are out of the product scope | Penal subjects are excluded at the query, dropped when flattening, guarded at load and checked at the end |
 | Loading into a database the API did not migrate would corrupt or fail midway | The pipeline refuses to start without `dw`, and the load file refuses to run on a different schema version |
