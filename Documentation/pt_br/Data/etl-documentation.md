@@ -242,6 +242,18 @@ Os acórdãos são ligados aos temas em `bridge_theme_ruling` por `pipeline/ruli
 - Quando o número do acórdão tem 20 dígitos (número CNJ), o acórdão é ligado aos temas desse processo, por `dim_case`, `bridge_case_subject` e `bridge_theme_subject`, com `link_method` `cnj_exact`.
 - Os acórdãos que ficaram sem ligação são ligados por similaridade entre a ementa e o nome do tema, com o mesmo método e o mesmo limite da doutrina (`embedding_cosine+lexical`, similaridade de cosseno de no mínimo 0,55), mais a confirmação lexical das palavras distintivas do nome do tema. Só o trecho do assunto no cabeçalho da ementa é comparado, sem as partes processuais, e os temas com nome de área da TPU ficam de fora. Cada acórdão fica com no máximo 3 temas, e cada linha grava `similarity` e `similarity_threshold`.
 
+### 3.11 Temas que mudaram
+
+A view materializada `dw.theme_shift` aponta os temas cujo entendimento virou nos últimos dois anos (US-42). Ela é criada pelas migrations da API (V031 a V033) e preenchida pelo `REFRESH` da carga, como as outras views; o pipeline não tem passo próprio para ela, e nenhum modelo de linguagem participa (D-37).
+
+- **Janelas fixas** pelo ano da decisão: a anterior, 2021–2024, e a recente, 2025–2026.
+- **Taxa de cada janela:** a proporção de resultados *procedente* (a procedência em parte conta como procedente) entre os processos julgados no mérito, somando as linhas de `dw.theme_by_year` da janela. Decisões de recurso não entram.
+- **Piso de `n`:** cada janela precisa de pelo menos 20 julgados (`strength_config.min_judged_for_shift`, D-32). Abaixo disso em qualquer janela, o tema não aparece.
+- **Teste:** teste de duas proporções com a proporção combinada das duas janelas. O tema só é mudança quando o p é menor que 0,05 (`strength_config.shift_max_p_value`) **e** as taxas diferem em pelo menos 20 pontos (`strength_config.shift_min_points`). Os três limites vêm do default da coluna, porque a carga grava a `strength_config` sem informá-los.
+- **Grão:** uma linha por tema que passa na regra, com procedentes, julgados e taxa de cada janela, a diferença com sinal (`rate_difference`, recente menos anterior, que dá a direção) e o `p_value`.
+
+A API expõe a lista em `GET /api/themes/shifts` e a mudança de cada tema no campo `shift` da busca e do detalhe, sempre com as duas taxas e o `n` de cada janela.
+
 ## 4. Carga dos dados (Load)
 
 ### Modelo de destino
@@ -255,8 +267,7 @@ O destino é o PostgreSQL 16 (locale ICU `pt-BR`, extensões `unaccent` e `pg_tr
 | Pontes | `bridge_case_subject`, `bridge_subject_doctrine`, `bridge_subject_precedent`, `bridge_theme_precedent`, `bridge_theme_ruling`, `bridge_theme_subject` |
 | Dados do caso vindos do site do tribunal | `case_site_detail` (uma linha por processo coletado) e `case_site_movement` (as movimentações públicas dele) |
 | Tabelas de apoio | `search_synonym`, `strength_config`, `theme_narrative` |
-| Views materializadas | `case_current_result`, `data_provenance`, `theme_outcome_distribution`, `theme_strength`, `theme_summary` |
-| View | `theme_provenance` |
+| Views materializadas | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
 
 Schemas de trabalho no banco de carga: `raw` (payloads originais, inclusive `stj_precedent`, `stj_ruling` e `court_site_case`, mantidos para que recarregar nunca exija voltar às fontes), `staging` (registros achatados) e `etl` (o registro de temas). Só o `dw` vai para o destino.
 
@@ -394,6 +405,8 @@ O workflow `Pipeline CI` (`.github/workflows/ci.yml`) roda em pull requests para
 | Um processo pode ser decidido num tribunal estadual e no STJ | O manifesto conta processos decididos em mais de um tribunal, e a regra é que esse processo conta uma vez, no tribunal da última decisão (D-41) |
 | As decisões do STJ vêm com o ministro ou um órgão interno, não com o colegiado | O colegiado é derivado do nome do órgão ou das datas de composição do ministro em `stj_panels.json`; o manifesto informa os órgãos que não puderam ser mapeados |
 | Um percentual numérico sobre poucas decisões engana | Abaixo do mínimo de julgados, os textos mostram a contagem em vez do percentual (D-32) |
+| Uma diferença de taxa entre poucas decisões pode ser só ruído | Um tema só é mudança com pelo menos 20 julgados em cada janela, p < 0,05 no teste de duas proporções e diferença de pelo menos 20 pontos |
+| Um tema só com decisões de recurso tem zero julgados de mérito numa janela, e o `REFRESH` da `theme_shift` dividia por zero, o que derrubaria a carga inteira | Toda divisão da view é protegida contra zero (V033), e o tema sem julgados fica de fora |
 | Um modelo de linguagem na carga deixaria os números inverificáveis | Nenhum modelo é chamado na carga automática; as narrativas são templates sobre números do `dw`, e todo número vem de um `SELECT` (D-37) |
 | Matéria penal está fora do escopo do produto | Assuntos penais são excluídos na consulta, descartados ao achatar, travados na carga e conferidos no final |
 | Carregar num banco que a API não migrou corromperia ou falharia no meio | O pipeline se recusa a começar sem o `dw`, e o arquivo de carga se recusa a rodar em outra versão de schema |
