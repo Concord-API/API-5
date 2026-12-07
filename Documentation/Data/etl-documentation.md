@@ -254,6 +254,18 @@ The materialized view `dw.theme_shift` points out the topics whose understanding
 
 The API exposes the list at `GET /api/themes/shifts` and each topic's shift in the `shift` field of the search and of the detail, always with both rates and the `n` of each window.
 
+### 3.12 Before and after the precedent
+
+The materialized view `dw.theme_precedent_split` compares how a topic's cases were decided before and after the STJ judged the related repetitive *Tema* (US-43). It is created by the API migrations (V034 and V035) and filled by the load's `REFRESH`; the pipeline has no step of its own for it, and no language model takes part (D-37).
+
+- **Related theme:** the plain view `dw.theme_related_repetitive` picks, for each topic, the STJ *Tema* with the highest similarity in `dw.bridge_theme_precedent`, as long as it has a judgment date (`judged_at`) and a similarity of 0.60 or more (`strength_config.related_precedent_min_similarity`). Other kinds of precedent do not count, and a tie goes to the *Tema* with the higher number.
+- **Sides:** before is the decision years earlier than the judgment year, after is the later ones. The judgment year is left out of both sides.
+- **Rate of each side:** the share of *procedente* outcomes among the topic's cases judged on the merits, summing the side's rows of `dw.theme_by_year`. The percentage is of the topic's cases, never of the precedent.
+- **`n` floor:** each side needs at least 20 judged cases (`strength_config.min_judged_for_precedent_split`, D-32). Below that, the view keeps the count and leaves the rate null.
+- **Grain:** one row per topic with a related *Tema*, with the precedent, the judgment date, the link method and similarity, the threshold used, and the upheld count, judged count and rate of each side.
+
+The API exposes the comparison in the `precedentSplit` field of the topic detail, with the STJ source and the link method and threshold. Without a related *Tema*, or with a side below the floor, the field is null and the `precedentSplit` block in `unavailable` says why, with both counts (US-26).
+
 ## 4. Data load (Load)
 
 ### Destination model
@@ -267,7 +279,7 @@ The destination is PostgreSQL 16 (ICU locale `pt-BR`, extensions `unaccent` and 
 | Bridges | `bridge_case_subject`, `bridge_subject_doctrine`, `bridge_subject_precedent`, `bridge_theme_precedent`, `bridge_theme_ruling`, `bridge_theme_subject` |
 | Case data from the court site | `case_site_detail` (one row per collected case) and `case_site_movement` (its public movements) |
 | Support tables | `search_synonym`, `strength_config`, `theme_narrative` |
-| Materialized views | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
+| Materialized views | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_precedent_split`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
 
 Working schemas in the load database: `raw` (original payloads, including `stj_precedent`, `stj_ruling` and `court_site_case`, kept so a reload never needs to go back to the sources), `staging` (flattened records) and `etl` (the theme registry). Only `dw` goes to the destination.
 
@@ -407,6 +419,8 @@ The `Pipeline CI` workflow (`.github/workflows/ci.yml`) runs on pull requests to
 | A numeric percentage over a handful of decisions misleads | Below the minimum number of judged cases, texts show the count instead of a percentage (D-32) |
 | A rate difference over few decisions may be just noise | A topic only counts as a shift with at least 20 judged cases in each window, p < 0.05 in the two-proportion test and a difference of at least 20 points |
 | A topic with appeal decisions only has zero merit judgments in a window, and the `theme_shift` `REFRESH` divided by zero, which would break the whole load | Every division in the view is guarded against zero (V033), and the topic with no judged cases is left out |
+| Cases decided in the year the *Tema* was judged may come before or after it, and the `dw` only aggregates by year | The judgment year is left out of both sides of the before and after comparison |
+| A weak link between a topic and a *Tema* would put an unrelated judgment date on the topic's chart | Only a *Tema* with a similarity of 0.60 or more and a judgment date counts, and the screen declares the link method and threshold |
 | A language model in the load would make numbers unverifiable | No model is called in the automatic load; narratives are templates over `dw` numbers, and every number comes from a `SELECT` (D-37) |
 | Penal matters are out of the product scope | Penal subjects are excluded at the query, dropped when flattening, guarded at load and checked at the end |
 | Loading into a database the API did not migrate would corrupt or fail midway | The pipeline refuses to start without `dw`, and the load file refuses to run on a different schema version |

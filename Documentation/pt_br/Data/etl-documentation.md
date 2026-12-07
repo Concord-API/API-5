@@ -254,6 +254,18 @@ A view materializada `dw.theme_shift` aponta os temas cujo entendimento virou no
 
 A API expõe a lista em `GET /api/themes/shifts` e a mudança de cada tema no campo `shift` da busca e do detalhe, sempre com as duas taxas e o `n` de cada janela.
 
+### 3.12 Antes e depois do precedente
+
+A view materializada `dw.theme_precedent_split` compara como os processos de um tema foram decididos antes e depois de o STJ julgar o *Tema* repetitivo relacionado (US-43). Ela é criada pelas migrations da API (V034 e V035) e preenchida pelo `REFRESH` da carga; o pipeline não tem passo próprio para ela, e nenhum modelo de linguagem participa (D-37).
+
+- **Tema relacionado:** a view comum `dw.theme_related_repetitive` escolhe, para cada tema, o *Tema* do STJ com a maior similaridade em `dw.bridge_theme_precedent`, desde que tenha data de julgamento (`judged_at`) e similaridade igual ou acima de 0,60 (`strength_config.related_precedent_min_similarity`). Os outros tipos de precedente não contam, e no empate fica o *Tema* de número maior.
+- **Lados:** antes são os anos de decisão menores que o ano do julgamento, depois são os maiores. O ano do julgamento fica fora dos dois lados.
+- **Taxa de cada lado:** a proporção de resultados *procedente* entre os processos do tema julgados no mérito, somando as linhas de `dw.theme_by_year` do lado. O percentual é dos processos do tema, nunca do precedente.
+- **Piso de `n`:** cada lado precisa de pelo menos 20 julgados (`strength_config.min_judged_for_precedent_split`, D-32). Abaixo disso, a view guarda a contagem e deixa a taxa nula.
+- **Grão:** uma linha por tema com *Tema* relacionado, com o precedente, a data do julgamento, o método e a similaridade da ligação, o limiar usado e os procedentes, os julgados e a taxa de cada lado.
+
+A API expõe a comparação no campo `precedentSplit` do detalhe do tema, com a fonte do STJ e o método e o limiar da ligação. Sem *Tema* relacionado, ou com um lado abaixo do piso, o campo vem nulo e o bloco `precedentSplit` em `unavailable` diz por quê, com as duas contagens (US-26).
+
 ## 4. Carga dos dados (Load)
 
 ### Modelo de destino
@@ -267,7 +279,7 @@ O destino é o PostgreSQL 16 (locale ICU `pt-BR`, extensões `unaccent` e `pg_tr
 | Pontes | `bridge_case_subject`, `bridge_subject_doctrine`, `bridge_subject_precedent`, `bridge_theme_precedent`, `bridge_theme_ruling`, `bridge_theme_subject` |
 | Dados do caso vindos do site do tribunal | `case_site_detail` (uma linha por processo coletado) e `case_site_movement` (as movimentações públicas dele) |
 | Tabelas de apoio | `search_synonym`, `strength_config`, `theme_narrative` |
-| Views materializadas | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
+| Views materializadas | `case_current_result`, `data_provenance`, `theme_appeal_by_instance`, `theme_by_court`, `theme_by_judging_body`, `theme_by_year`, `theme_court_activity`, `theme_outcome_distribution`, `theme_precedent_split`, `theme_provenance`, `theme_shift`, `theme_strength`, `theme_summary` |
 
 Schemas de trabalho no banco de carga: `raw` (payloads originais, inclusive `stj_precedent`, `stj_ruling` e `court_site_case`, mantidos para que recarregar nunca exija voltar às fontes), `staging` (registros achatados) e `etl` (o registro de temas). Só o `dw` vai para o destino.
 
@@ -407,6 +419,8 @@ O workflow `Pipeline CI` (`.github/workflows/ci.yml`) roda em pull requests para
 | Um percentual numérico sobre poucas decisões engana | Abaixo do mínimo de julgados, os textos mostram a contagem em vez do percentual (D-32) |
 | Uma diferença de taxa entre poucas decisões pode ser só ruído | Um tema só é mudança com pelo menos 20 julgados em cada janela, p < 0,05 no teste de duas proporções e diferença de pelo menos 20 pontos |
 | Um tema só com decisões de recurso tem zero julgados de mérito numa janela, e o `REFRESH` da `theme_shift` dividia por zero, o que derrubaria a carga inteira | Toda divisão da view é protegida contra zero (V033), e o tema sem julgados fica de fora |
+| Os processos decididos no ano do julgamento do *Tema* podem ser de antes ou de depois dele, e o `dw` só agrega por ano | O ano do julgamento fica fora dos dois lados da comparação de antes e depois |
+| Uma ligação fraca entre tema e *Tema* poria uma data de julgamento sem relação no gráfico do tema | Só conta o *Tema* com similaridade de 0,60 para cima e com data de julgamento, e a tela declara o método e o limiar da ligação |
 | Um modelo de linguagem na carga deixaria os números inverificáveis | Nenhum modelo é chamado na carga automática; as narrativas são templates sobre números do `dw`, e todo número vem de um `SELECT` (D-37) |
 | Matéria penal está fora do escopo do produto | Assuntos penais são excluídos na consulta, descartados ao achatar, travados na carga e conferidos no final |
 | Carregar num banco que a API não migrou corromperia ou falharia no meio | O pipeline se recusa a começar sem o `dw`, e o arquivo de carga se recusa a rodar em outra versão de schema |
