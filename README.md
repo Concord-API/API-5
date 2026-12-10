@@ -21,6 +21,7 @@ See the portuguese(br) version of the documentation [here](Documentation/pt_br/R
 - [Product Goal](Documentation/Scrum/product-goal.md)
 - [Functional Requirements](Documentation/Requirements/functional-requirements.md)
 - [Non Functional Requirements](Documentation/Requirements/non-functional-requirements.md)
+- [Architecture](Documentation/Architecture/README.md)
 - [DevOps](Documentation/DevOps/README.md)
 - [Team](#team)
 - [How to contribute](#how-to-contribute)
