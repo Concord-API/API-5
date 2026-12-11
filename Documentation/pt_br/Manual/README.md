@@ -1,8 +1,10 @@
 # Manual do Ratio
 
+Veja a versão em inglês [aqui](../../Manual/README.md).
+
 | | |
 | --- | --- |
-| Escrito por | `vp-p` |
+| Escrito por | Vinicius - PO |
 | Atualizado em | 10/12/2026 |
 | Versão em PDF | [manual-do-ratio.pdf](manual-do-ratio.pdf) |
 
