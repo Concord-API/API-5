@@ -6409,18 +6409,18 @@
    "task": "42.4",
    "story": "US-42",
    "title": "42.4 Build the shifting topics block on the home page",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-27T01:26:46Z",
-   "closed_at": null,
-   "status": "Review",
-   "status_since": "2026-12-10T21:16:39Z",
+   "closed_at": "2026-12-11T06:05:25Z",
+   "status": "Done",
+   "status_since": "2026-12-11T06:05:24Z",
    "assignees": [
     "thiagosabreu"
    ],
    "sprint": 4,
    "hours": 4.0,
-   "state_reason": null,
-   "days_in_status": 1,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
    }
@@ -6453,18 +6453,18 @@
    "task": "42.6",
    "story": "US-42",
    "title": "42.6 Test that a shift under the n floor or not significant never shows",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-27T01:27:02Z",
-   "closed_at": null,
-   "status": "Review",
-   "status_since": "2026-12-10T21:23:07Z",
+   "closed_at": "2026-12-11T06:05:41Z",
+   "status": "Done",
+   "status_since": "2026-12-11T06:05:40Z",
    "assignees": [
     "thiagosabreu"
    ],
    "sprint": 4,
    "hours": 2.0,
-   "state_reason": null,
-   "days_in_status": 1,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
     "Dias até o 1º commit": 14
    }
@@ -6656,20 +6656,20 @@
    "task": "DVP-86",
    "story": null,
    "title": "DVP-86 Refresh the pipeline schema fixture and publish the load at the new schema version",
-   "state": "OPEN",
+   "state": "CLOSED",
    "created_at": "2026-11-27T01:28:07Z",
-   "closed_at": null,
-   "status": "Todo",
-   "status_since": "2026-11-27T01:28:11Z",
+   "closed_at": "2026-12-11T21:32:50Z",
+   "status": "Done",
+   "status_since": "2026-12-11T21:32:47Z",
    "assignees": [
-    "thiagosabreu"
+    "joaoandrade17"
    ],
    "sprint": 4,
    "hours": 2.0,
-   "state_reason": null,
-   "days_in_status": 15,
+   "state_reason": "COMPLETED",
+   "days_in_status": null,
    "times": {
-    "Dias até o 1º commit": 14
+    "Dias até o 1º commit": null
    }
   },
   {
@@ -6743,6 +6743,12 @@
   {
    "number": 434,
    "story": "US-43",
+   "sprint": 4,
+   "state": "CLOSED"
+  },
+  {
+   "number": 426,
+   "story": "US-42",
    "sprint": 4,
    "state": "CLOSED"
   },
@@ -6823,12 +6829,6 @@
    "story": "US-03",
    "sprint": 2,
    "state": "CLOSED"
-  },
-  {
-   "number": 426,
-   "story": "US-42",
-   "sprint": 4,
-   "state": "OPEN"
   },
   {
    "number": 22,
@@ -9071,10 +9071,6 @@
    "author": "RichardCordeiro"
   },
   {
-   "date": "2026-11-27T01:28:11Z",
-   "author": "thiagosabreu"
-  },
-  {
    "date": "2026-11-27T19:53:04Z",
    "author": "vp-p"
   },
@@ -9271,20 +9267,24 @@
    "author": "IsaacOliveiraSouza"
   },
   {
-   "date": "2026-12-10T21:16:39Z",
-   "author": "thiagosabreu"
-  },
-  {
    "date": "2026-12-10T21:16:40Z",
    "author": "victorgsnogueira"
   },
   {
-   "date": "2026-12-10T21:23:07Z",
+   "date": "2026-12-10T21:23:08Z",
+   "author": "victorgsnogueira"
+  },
+  {
+   "date": "2026-12-11T06:05:24Z",
    "author": "thiagosabreu"
   },
   {
-   "date": "2026-12-10T21:23:08Z",
-   "author": "victorgsnogueira"
+   "date": "2026-12-11T06:05:40Z",
+   "author": "thiagosabreu"
+  },
+  {
+   "date": "2026-12-11T21:32:47Z",
+   "author": "joaoandrade17"
   }
  ],
  "metrics": [
@@ -10373,7 +10373,7 @@
    "semana": null,
    "dia": "S4·23/11",
    "etapa": "Restante",
-   "valor": 71.0,
+   "valor": 77.0,
    "pessoa": null
   },
   {
@@ -10381,7 +10381,7 @@
    "semana": null,
    "dia": "S4·23/11",
    "etapa": "Ideal",
-   "valor": 71.0,
+   "valor": 77.0,
    "pessoa": null
   },
   {
@@ -10389,7 +10389,7 @@
    "semana": null,
    "dia": "S4·24/11",
    "etapa": "Restante",
-   "valor": 71.0,
+   "valor": 77.0,
    "pessoa": null
   },
   {
@@ -10397,7 +10397,7 @@
    "semana": null,
    "dia": "S4·24/11",
    "etapa": "Ideal",
-   "valor": 67.1,
+   "valor": 72.7,
    "pessoa": null
   },
   {
@@ -10405,7 +10405,7 @@
    "semana": null,
    "dia": "S4·25/11",
    "etapa": "Restante",
-   "valor": 71.0,
+   "valor": 77.0,
    "pessoa": null
   },
   {
@@ -10413,7 +10413,7 @@
    "semana": null,
    "dia": "S4·25/11",
    "etapa": "Ideal",
-   "valor": 63.1,
+   "valor": 68.4,
    "pessoa": null
   },
   {
@@ -10421,7 +10421,7 @@
    "semana": null,
    "dia": "S4·26/11",
    "etapa": "Restante",
-   "valor": 65.0,
+   "valor": 71.0,
    "pessoa": null
   },
   {
@@ -10429,7 +10429,7 @@
    "semana": null,
    "dia": "S4·26/11",
    "etapa": "Ideal",
-   "valor": 59.2,
+   "valor": 64.2,
    "pessoa": null
   },
   {
@@ -10437,7 +10437,7 @@
    "semana": null,
    "dia": "S4·27/11",
    "etapa": "Restante",
-   "valor": 65.0,
+   "valor": 71.0,
    "pessoa": null
   },
   {
@@ -10445,7 +10445,7 @@
    "semana": null,
    "dia": "S4·27/11",
    "etapa": "Ideal",
-   "valor": 55.2,
+   "valor": 59.9,
    "pessoa": null
   },
   {
@@ -10741,7 +10741,7 @@
    "semana": null,
    "dia": "S4·28/11",
    "etapa": "Restante",
-   "valor": 54.0,
+   "valor": 60.0,
    "pessoa": null
   },
   {
@@ -10749,7 +10749,7 @@
    "semana": null,
    "dia": "S4·28/11",
    "etapa": "Ideal",
-   "valor": 51.3,
+   "valor": 55.6,
    "pessoa": null
   },
   {
@@ -10757,7 +10757,7 @@
    "semana": null,
    "dia": "S4·29/11",
    "etapa": "Restante",
-   "valor": 53.0,
+   "valor": 59.0,
    "pessoa": null
   },
   {
@@ -10765,7 +10765,7 @@
    "semana": null,
    "dia": "S4·29/11",
    "etapa": "Ideal",
-   "valor": 47.3,
+   "valor": 51.3,
    "pessoa": null
   },
   {
@@ -10789,7 +10789,7 @@
    "semana": null,
    "dia": "S4·30/11",
    "etapa": "Restante",
-   "valor": 53.0,
+   "valor": 59.0,
    "pessoa": null
   },
   {
@@ -10797,7 +10797,7 @@
    "semana": null,
    "dia": "S4·30/11",
    "etapa": "Ideal",
-   "valor": 43.4,
+   "valor": 47.1,
    "pessoa": null
   },
   {
@@ -10805,7 +10805,7 @@
    "semana": null,
    "dia": "S4·01/12",
    "etapa": "Restante",
-   "valor": 53.0,
+   "valor": 59.0,
    "pessoa": null
   },
   {
@@ -10813,7 +10813,7 @@
    "semana": null,
    "dia": "S4·01/12",
    "etapa": "Ideal",
-   "valor": 39.4,
+   "valor": 42.8,
    "pessoa": null
   },
   {
@@ -10821,7 +10821,7 @@
    "semana": null,
    "dia": "S4·02/12",
    "etapa": "Restante",
-   "valor": 41.0,
+   "valor": 47.0,
    "pessoa": null
   },
   {
@@ -10829,7 +10829,7 @@
    "semana": null,
    "dia": "S4·02/12",
    "etapa": "Ideal",
-   "valor": 35.5,
+   "valor": 38.5,
    "pessoa": null
   },
   {
@@ -10845,7 +10845,7 @@
    "semana": null,
    "dia": "S4·03/12",
    "etapa": "Restante",
-   "valor": 36.0,
+   "valor": 42.0,
    "pessoa": null
   },
   {
@@ -10853,7 +10853,7 @@
    "semana": null,
    "dia": "S4·03/12",
    "etapa": "Ideal",
-   "valor": 31.6,
+   "valor": 34.2,
    "pessoa": null
   },
   {
@@ -10869,7 +10869,7 @@
    "semana": null,
    "dia": "S4·04/12",
    "etapa": "Restante",
-   "valor": 36.0,
+   "valor": 42.0,
    "pessoa": null
   },
   {
@@ -10877,7 +10877,7 @@
    "semana": null,
    "dia": "S4·04/12",
    "etapa": "Ideal",
-   "valor": 27.6,
+   "valor": 29.9,
    "pessoa": null
   },
   {
@@ -10885,7 +10885,7 @@
    "semana": null,
    "dia": "S4·05/12",
    "etapa": "Restante",
-   "valor": 36.0,
+   "valor": 42.0,
    "pessoa": null
   },
   {
@@ -10893,7 +10893,7 @@
    "semana": null,
    "dia": "S4·05/12",
    "etapa": "Ideal",
-   "valor": 23.7,
+   "valor": 25.7,
    "pessoa": null
   },
   {
@@ -10901,7 +10901,7 @@
    "semana": null,
    "dia": "S4·06/12",
    "etapa": "Restante",
-   "valor": 34.0,
+   "valor": 40.0,
    "pessoa": null
   },
   {
@@ -10909,7 +10909,7 @@
    "semana": null,
    "dia": "S4·06/12",
    "etapa": "Ideal",
-   "valor": 19.7,
+   "valor": 21.4,
    "pessoa": null
   },
   {
@@ -10917,7 +10917,7 @@
    "semana": "S4·3",
    "dia": null,
    "etapa": "Tasks criadas",
-   "valor": 0.0,
+   "valor": 1.0,
    "pessoa": null
   },
   {
@@ -10925,7 +10925,7 @@
    "semana": "S4·3",
    "dia": null,
    "etapa": "Commits",
-   "valor": 24.0,
+   "valor": 32.0,
    "pessoa": null
   },
   {
@@ -10933,7 +10933,7 @@
    "semana": null,
    "dia": "S4·07/12",
    "etapa": "Restante",
-   "valor": 23.0,
+   "valor": 29.0,
    "pessoa": null
   },
   {
@@ -10941,7 +10941,7 @@
    "semana": null,
    "dia": "S4·07/12",
    "etapa": "Ideal",
-   "valor": 15.8,
+   "valor": 17.1,
    "pessoa": null
   },
   {
@@ -10949,7 +10949,7 @@
    "semana": "S4",
    "dia": null,
    "etapa": "Commits por pessoa",
-   "valor": 11.0,
+   "valor": 19.0,
    "pessoa": "thiagosabreu"
   },
   {
@@ -10957,7 +10957,7 @@
    "semana": null,
    "dia": "S4·08/12",
    "etapa": "Restante",
-   "valor": 18.0,
+   "valor": 24.0,
    "pessoa": null
   },
   {
@@ -10965,7 +10965,7 @@
    "semana": null,
    "dia": "S4·08/12",
    "etapa": "Ideal",
-   "valor": 11.8,
+   "valor": 12.8,
    "pessoa": null
   },
   {
@@ -10981,7 +10981,39 @@
    "semana": null,
    "dia": "S4·09/12",
    "etapa": "Ideal",
-   "valor": 7.9,
+   "valor": 8.6,
+   "pessoa": null
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhQdDng",
+   "semana": null,
+   "dia": "S4·10/12",
+   "etapa": "Restante",
+   "valor": 8.0,
+   "pessoa": null
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhQdDow",
+   "semana": null,
+   "dia": "S4·10/12",
+   "etapa": "Ideal",
+   "valor": 4.3,
+   "pessoa": null
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhQdDqg",
+   "semana": null,
+   "dia": "S4·11/12",
+   "etapa": "Restante",
+   "valor": 8.0,
+   "pessoa": null
+  },
+  {
+   "item_id": "PVTI_lADODACFtM4BjOFPzhQdDr8",
+   "semana": null,
+   "dia": "S4·11/12",
+   "etapa": "Ideal",
+   "valor": 0.0,
    "pessoa": null
   }
  ],
@@ -13358,7 +13390,7 @@
    "base": "main",
    "task": null,
    "created_at": "2026-12-03T19:57:35Z",
-   "merged_at": null,
+   "merged_at": "2026-12-11T21:06:01Z",
    "first_commit_at": "2026-12-03T17:26:53Z",
    "first_review_at": "2026-12-07T23:51:48Z"
   },
@@ -13413,8 +13445,52 @@
    "base": "us42",
    "task": "42.6",
    "created_at": "2026-12-10T21:22:26Z",
-   "merged_at": null,
+   "merged_at": "2026-12-11T06:05:08Z",
    "first_commit_at": "2026-12-10T21:21:48Z",
+   "first_review_at": null
+  },
+  {
+   "repo": "API5-Backend",
+   "number": 222,
+   "branch": "sync-us43-with-us42",
+   "base": "us43",
+   "task": null,
+   "created_at": "2026-12-11T20:45:37Z",
+   "merged_at": "2026-12-11T21:07:02Z",
+   "first_commit_at": "2026-12-02T22:19:59Z",
+   "first_review_at": null
+  },
+  {
+   "repo": "API5-Backend",
+   "number": 223,
+   "branch": "us42",
+   "base": "main",
+   "task": null,
+   "created_at": "2026-12-11T20:45:39Z",
+   "merged_at": "2026-12-11T21:13:48Z",
+   "first_commit_at": "2026-12-02T22:19:59Z",
+   "first_review_at": "2026-12-11T21:11:06Z"
+  },
+  {
+   "repo": "API5-Backend",
+   "number": 224,
+   "branch": "us43",
+   "base": "main",
+   "task": null,
+   "created_at": "2026-12-11T20:45:41Z",
+   "merged_at": "2026-12-11T21:18:28Z",
+   "first_commit_at": "2026-12-02T22:19:59Z",
+   "first_review_at": "2026-12-11T21:10:57Z"
+  },
+  {
+   "repo": "API5-Backend",
+   "number": 225,
+   "branch": "main",
+   "base": "us0",
+   "task": null,
+   "created_at": "2026-12-11T21:23:50Z",
+   "merged_at": null,
+   "first_commit_at": "2026-12-02T22:19:59Z",
    "first_review_at": null
   },
   {
@@ -14964,7 +15040,7 @@
    "base": "main",
    "task": null,
    "created_at": "2026-12-03T19:57:16Z",
-   "merged_at": null,
+   "merged_at": "2026-12-11T21:08:56Z",
    "first_commit_at": "2026-12-03T17:26:48Z",
    "first_review_at": "2026-12-07T23:51:57Z"
   },
@@ -14997,8 +15073,52 @@
    "base": "us42",
    "task": "42.4",
    "created_at": "2026-12-10T21:16:03Z",
-   "merged_at": null,
+   "merged_at": "2026-12-11T06:05:00Z",
    "first_commit_at": "2026-12-10T21:13:10Z",
+   "first_review_at": null
+  },
+  {
+   "repo": "API5-Frontend",
+   "number": 145,
+   "branch": "sync-us43-with-us42",
+   "base": "us43",
+   "task": null,
+   "created_at": "2026-12-11T20:45:46Z",
+   "merged_at": "2026-12-11T21:06:43Z",
+   "first_commit_at": "2026-12-02T23:37:40Z",
+   "first_review_at": null
+  },
+  {
+   "repo": "API5-Frontend",
+   "number": 146,
+   "branch": "us42",
+   "base": "main",
+   "task": null,
+   "created_at": "2026-12-11T20:45:49Z",
+   "merged_at": "2026-12-11T21:14:06Z",
+   "first_commit_at": "2026-12-02T23:37:40Z",
+   "first_review_at": "2026-12-11T21:10:41Z"
+  },
+  {
+   "repo": "API5-Frontend",
+   "number": 147,
+   "branch": "us43",
+   "base": "main",
+   "task": null,
+   "created_at": "2026-12-11T20:45:51Z",
+   "merged_at": "2026-12-11T21:18:54Z",
+   "first_commit_at": "2026-12-02T23:37:40Z",
+   "first_review_at": "2026-12-11T21:10:26Z"
+  },
+  {
+   "repo": "API5-Frontend",
+   "number": 148,
+   "branch": "main",
+   "base": "us0",
+   "task": null,
+   "created_at": "2026-12-11T21:23:53Z",
+   "merged_at": null,
+   "first_commit_at": "2026-12-02T23:37:40Z",
    "first_review_at": null
   },
   {
@@ -26662,7 +26782,7 @@
    "semana": null,
    "dia": "S4·11/12",
    "etapa": "Restante",
-   "valor": 8.0
+   "valor": 0
   },
   {
    "semana": null,
