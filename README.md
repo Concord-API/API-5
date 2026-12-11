@@ -23,7 +23,7 @@ See the portuguese(br) version of the documentation [here](Documentation/pt_br/R
 - [Non Functional Requirements](Documentation/Requirements/non-functional-requirements.md)
 - [Architecture](Documentation/Architecture/README.md)
 - [DevOps](Documentation/DevOps/README.md)
-- [Ratio Manual](Documentation/pt_br/Manual/README.md) (Portuguese only)
+- [Ratio Manual](Documentation/Manual/README.md)
 - [Team](#team)
 - [How to contribute](#how-to-contribute)
   - [Branches](#branches)
